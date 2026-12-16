@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="338" viewBox="0 0 810 338" role="img" aria-labelledby="title desc">
+<title id="title">Serial schedules satisfy strict 2PL, which avoids cascading rollback and implies basic 2PL.</title>
+<desc id="desc">Serial schedules satisfy strict 2PL, which avoids cascading rollback and implies basic 2PL.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Which schedules are guaranteed by each rule?</text>
+<rect x="42" y="62" width="347" height="34" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="215.5" y="84.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Serial schedules</text>
+<path d="M215 97 L215 107" fill="none" stroke="#496479" stroke-width="1.4" marker-end="url(#arrow496479)"/>
+<rect x="42" y="108" width="347" height="34" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="215.5" y="130.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Strict two-phase locking</text>
+<path d="M215 143 L215 153" fill="none" stroke="#496479" stroke-width="1.4" marker-end="url(#arrow496479)"/>
+<rect x="42" y="154" width="347" height="34" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="215.5" y="176.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Basic two-phase locking</text>
+<path d="M215 189 L215 199" fill="none" stroke="#496479" stroke-width="1.4" marker-end="url(#arrow496479)"/>
+<rect x="42" y="200" width="347" height="34" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="215.5" y="222.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Conflict serializable</text>
+<path d="M215 235 L215 245" fill="none" stroke="#496479" stroke-width="1.4" marker-end="url(#arrow496479)"/>
+<rect x="42" y="246" width="347" height="34" rx="6" fill="#F2F6FA" stroke="#172F46" stroke-width="1.4"/>
+<text x="215.5" y="268.1" font-size="15" fill="#172F46" text-anchor="middle" font-weight="bold">View serializable</text>
+<path d="M414 78 L414 124" fill="none" stroke="#00776E" stroke-width="2"/>
+<path d="M401 78 L414 78" fill="none" stroke="#00776E" stroke-width="2"/>
+<path d="M401 124 L414 124" fill="none" stroke="#00776E" stroke-width="2"/>
+<path d="M414 101 L468 101" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<rect x="470" y="67" width="307" height="68" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="623.5" y="96.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">No cascading rollback</text>
+<text x="623.5" y="116.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">is possible</text>
+<text x="623" y="195.44" font-size="16" fill="#496479" text-anchor="middle">A basic 2PL schedule can allow</text>
+<text x="623" y="215.44" font-size="16" fill="#496479" text-anchor="middle">a read of uncommitted data.</text>
+<text x="623" y="235.44" font-size="16" fill="#496479" text-anchor="middle">That read may cause a cascade.</text>
+<path d="M24 290 L786 290" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="405" y="319.1" font-size="15" fill="#496479" text-anchor="middle">Each downward arrow means that every schedule in the upper group also belongs to the lower one.</text>
+</g>
+</svg>

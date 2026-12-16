@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="305" viewBox="0 0 820 305" role="img" aria-labelledby="title desc">
+<title id="title">Two transactions each see two doctors on call, then independently take one off call.</title>
+<desc id="desc">Two transactions each see two doctors on call, then independently take one off call.</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Write skew under snapshot isolation</text>
+<rect x="25" y="59" width="152" height="37" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101" y="82.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Stage</text>
+<rect x="177" y="59" width="309" height="37" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="331.5" y="82.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Transaction A</text>
+<rect x="486" y="59" width="309" height="37" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="640.5" y="82.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Transaction B</text>
+<rect x="25" y="96" width="152" height="37" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101" y="119.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Read snapshot</text>
+<rect x="177" y="96" width="309" height="37" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="331.5" y="119.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Alice and Bob on call</text>
+<rect x="486" y="96" width="309" height="37" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="640.5" y="119.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Alice and Bob on call</text>
+<rect x="25" y="133" width="152" height="37" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101" y="156.94" font-size="16" fill="#172F46" text-anchor="middle">Update</text>
+<rect x="177" y="133" width="309" height="37" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="331.5" y="156.94" font-size="16" fill="#172F46" text-anchor="middle">Set Alice to off</text>
+<rect x="486" y="133" width="309" height="37" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="640.5" y="156.94" font-size="16" fill="#172F46" text-anchor="middle">Set Bob to off</text>
+<rect x="25" y="170" width="152" height="37" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101" y="193.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Commit</text>
+<rect x="177" y="170" width="309" height="37" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="331.5" y="193.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Succeeds</text>
+<rect x="486" y="170" width="309" height="37" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="640.5" y="193.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Succeeds</text>
+<rect x="25" y="207" width="152" height="37" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101" y="230.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Result</text>
+<rect x="177" y="207" width="309" height="37" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="331.5" y="230.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Alice off</text>
+<rect x="486" y="207" width="309" height="37" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="640.5" y="230.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Bob off</text>
+<rect x="25" y="59" width="770" height="185" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M24 257 L796 257" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="410" y="286.1" font-size="15" fill="#496479" text-anchor="middle">Each transaction updates a different row. After both commit, nobody is on call.</text>
+</g>
+</svg>

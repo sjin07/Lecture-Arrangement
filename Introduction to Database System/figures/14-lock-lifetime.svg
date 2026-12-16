@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="365" viewBox="0 0 820 365" role="img" aria-labelledby="title desc">
+<title id="title">The transaction releases its shared lock first and holds both exclusive locks until commit.</title>
+<desc id="desc">The transaction releases its shared lock first and holds both exclusive locks until commit.</desc>
+<defs><marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Two-phase locking over one transaction</text>
+<rect x="90" y="66" width="345" height="188" rx="0" fill="#E2EFFD" stroke="#E2EFFD" stroke-width="0"/>
+<rect x="435" y="66" width="279" height="188" rx="0" fill="#D8F4EE" stroke="#D8F4EE" stroke-width="0"/>
+<text x="250" y="90.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Acquire locks</text>
+<text x="573" y="90.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Release locks</text>
+<text x="65" y="258.76" font-size="14" fill="#496479" text-anchor="middle">0</text>
+<path d="M88 254 L751 254" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="65" y="214.76" font-size="14" fill="#496479" text-anchor="middle">1</text>
+<path d="M88 210 L751 210" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="65" y="170.76" font-size="14" fill="#496479" text-anchor="middle">2</text>
+<path d="M88 166 L751 166" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="65" y="126.76" font-size="14" fill="#496479" text-anchor="middle">3</text>
+<path d="M88 122 L751 122" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="50" y="66.76" font-size="14" fill="#496479" text-anchor="middle" font-weight="bold">Locks</text>
+<path d="M88 254 L778 254" fill="none" stroke="#496479" stroke-width="1.5" marker-end="url(#arrow496479)"/>
+<path d="M90 254 L150 254 L150 210 L256 210 L256 166 L360 166 L360 122 L435 122" fill="none" stroke="#285DA0" stroke-width="3"/>
+<path d="M435 122 L510 122 L510 166 L714 166 L714 254 L753 254" fill="none" stroke="#00776E" stroke-width="3"/>
+<circle cx="150" cy="210" r="5" fill="#FFFFFF" stroke="#285DA0" stroke-width="2.7"/>
+<text x="150" y="283.76" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">X on A</text>
+<circle cx="256" cy="166" r="5" fill="#FFFFFF" stroke="#285DA0" stroke-width="2.7"/>
+<text x="256" y="283.76" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">X on B</text>
+<circle cx="360" cy="122" r="5" fill="#FFFFFF" stroke="#285DA0" stroke-width="2.7"/>
+<text x="360" y="283.76" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">S on C</text>
+<circle cx="510" cy="166" r="5" fill="#FFFFFF" stroke="#00776E" stroke-width="2.7"/>
+<text x="510" y="283.76" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Release S</text>
+<circle cx="714" cy="254" r="5" fill="#FFFFFF" stroke="#00776E" stroke-width="2.7"/>
+<text x="714" y="283.76" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Commit</text>
+<text x="605" y="195.76" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">X on A and B held</text>
+<path d="M24 317 L796 317" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="410" y="346.1" font-size="15" fill="#496479" text-anchor="middle">Strict 2PL holds exclusive locks until commit or abort. Shared locks may be released earlier.</text>
+</g>
+</svg>

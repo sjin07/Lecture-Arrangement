@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="283" viewBox="0 0 790 283" role="img" aria-labelledby="title desc">
+<title id="title">Splitting a nested order makes one row for each item with its order number and line number.</title>
+<desc id="desc">Splitting a nested order makes one row for each item with its order number and line number.</desc>
+<defs><marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">One item per row</text>
+<rect x="26" y="80" width="88" height="42" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="70" y="106.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Order</text>
+<rect x="114" y="80" width="199" height="42" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="213.5" y="106.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Items</text>
+<rect x="26" y="122" width="88" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="70" y="148.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">101</text>
+<rect x="114" y="122" width="199" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="213.5" y="148.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Notebook, Pencil</text>
+<rect x="26" y="164" width="88" height="42" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="70" y="190.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">102</text>
+<rect x="114" y="164" width="199" height="42" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="213.5" y="190.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Eraser</text>
+<rect x="26" y="80" width="287" height="126" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M329 145 L436 145" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<text x="384" y="127.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Unnest</text>
+<rect x="454" y="59" width="80" height="42" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="494" y="85.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Order</text>
+<rect x="534" y="59" width="70" height="42" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="569" y="85.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Line</text>
+<rect x="604" y="59" width="158" height="42" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="683" y="85.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Item</text>
+<rect x="454" y="101" width="80" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="494" y="127.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">101</text>
+<rect x="534" y="101" width="70" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="569" y="127.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">1</text>
+<rect x="604" y="101" width="158" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="683" y="127.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Notebook</text>
+<rect x="454" y="143" width="80" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="494" y="169.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">101</text>
+<rect x="534" y="143" width="70" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="569" y="169.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">2</text>
+<rect x="604" y="143" width="158" height="42" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="683" y="169.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Pencil</text>
+<rect x="454" y="185" width="80" height="42" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="494" y="211.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">102</text>
+<rect x="534" y="185" width="70" height="42" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="569" y="211.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">1</text>
+<rect x="604" y="185" width="158" height="42" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="683" y="211.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Eraser</text>
+<rect x="454" y="59" width="308" height="168" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M24 235 L766 235" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="395" y="264.1" font-size="15" fill="#496479" text-anchor="middle">The order number groups the items. A line number preserves their order within each list.</text>
+</g>
+</svg>

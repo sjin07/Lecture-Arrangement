@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="302" viewBox="0 0 790 302" role="img" aria-labelledby="title desc">
+<title id="title">The write at timestamp 25 rolls back because a transaction at timestamp 35 has already read Q₂.</title>
+<desc id="desc">The write at timestamp 25 rolls back because a transaction at timestamp 35 has already read Q₂.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">MVTO write  ·  Check the previous reader</text>
+<path d="M55 151 L745 151" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<circle cx="108" cy="151" r="23" fill="#F2F6FA" stroke="#285DA0" stroke-width="1.8"/>
+<text x="108" y="156.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Q₁</text>
+<text x="108" y="199.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="305" cy="151" r="23" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="305" y="156.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Q₂</text>
+<text x="305" y="199.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">20</text>
+<circle cx="699" cy="151" r="23" fill="#F2F6FA" stroke="#496479" stroke-width="1.8"/>
+<text x="699" y="156.44" font-size="16" fill="#496479" text-anchor="middle" font-weight="bold">Q₃</text>
+<text x="699" y="199.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">40</text>
+<path d="M404 95 L404 176" fill="none" stroke="#AD4823" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="404" y="82.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Write at 25</text>
+<path d="M402 114 L310 114" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M305 116 L305 126" fill="none" stroke="#00776E" stroke-width="2"/>
+<path d="M601 99 L601 175" fill="none" stroke="#6645A5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="601" y="84.44" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">Read at 35</text>
+<text x="601" y="199.1" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">35</text>
+<text x="404" y="199.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">25</text>
+<text x="560" y="229.76" font-size="14" fill="#496479" text-anchor="middle">Transaction timestamp</text>
+<text x="190" y="85.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Q₂ was already read at 35</text>
+<path d="M24 254 L766 254" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="395" y="282.56" font-size="13.41" fill="#496479" text-anchor="middle">A version at 25 would change what the reader at 35 should have seen. Reject the write and restart the writer.</text>
+</g>
+</svg>
