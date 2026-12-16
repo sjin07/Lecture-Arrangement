@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="608" viewBox="0 0 1060 608" role="img" aria-labelledby="title desc">
+<title id="title">Gorila connects an actor, replay memory and learner to a sharded parameter server</title>
+<desc id="desc">The actor stores transitions in replay memory. The learner samples them, calculates the online prediction and target value, and sends loss gradients to the parameter server. The server synchronizes actor and learner weights and periodically refreshes the target network.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+<marker id="arrow6645A5" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#6645A5"/></marker>
+<marker id="arrowAD4823" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#AD4823"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="65" width="402" height="144" rx="9" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.3"/>
+<text x="219" y="100.46" font-size="19" fill="#6645A5" text-anchor="middle" font-weight="bold">Parameter server</text>
+<rect x="36" y="121" width="102" height="61" rx="6" fill="#FFFFFF" stroke="#6645A5" stroke-width="1.4"/>
+<text x="87" y="156.6" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Shard 1</text>
+<rect x="163" y="121" width="102" height="61" rx="6" fill="#FFFFFF" stroke="#6645A5" stroke-width="1.4"/>
+<text x="214" y="156.6" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Shard 2</text>
+<rect x="300" y="121" width="102" height="61" rx="6" fill="#FFFFFF" stroke="#6645A5" stroke-width="1.4"/>
+<text x="351" y="156.6" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Shard K</text>
+<text x="282" y="156.44" font-size="16" fill="#6645A5" text-anchor="middle">…</text>
+<rect x="494" y="65" width="531" height="297" rx="9" fill="#F2F6FA" stroke="#90A9BE" stroke-width="1.3"/>
+<text x="760" y="98.46" font-size="19" fill="#285DA0" text-anchor="middle" font-weight="bold">Learner</text>
+<rect x="612" y="119" width="287" height="58" rx="6" fill="#172F46" stroke="#FFFFFF" stroke-width="1.4"/>
+<text x="755.5" y="153.78" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="bold">DQN loss</text>
+<rect x="515" y="262" width="187" height="65" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="608.5" y="299.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Online Q network</text>
+<rect x="822" y="262" width="182" height="65" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="913" y="299.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Target Q network</text>
+<path d="M670 261 L670 178" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="698" y="231.76" font-size="14" fill="#285DA0" text-anchor="middle">Q(s, a)</text>
+<path d="M629 178 L629 261" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<text x="580" y="230.76" font-size="14" fill="#AD4823" text-anchor="middle">Gradient</text>
+<path d="M874 261 L874 178" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="941" y="228.76" font-size="14" fill="#00776E" text-anchor="middle">Max Q at s′</text>
+<path d="M515 279 L383 279 L383 210" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<text x="442" y="264.76" font-size="14" fill="#AD4823" text-anchor="middle">Gradient</text>
+<path d="M346 210 L346 310 L515 310" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="435" y="333.76" font-size="14" fill="#285DA0" text-anchor="middle">Sync weights</text>
+<path d="M360 65 L360 26 L1041 26 L1041 295 L1005 295" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="736" y="50.76" font-size="14" fill="#00776E" text-anchor="middle">Sync target every N global steps</text>
+<rect x="18" y="415" width="430" height="172" rx="9" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.3"/>
+<text x="234" y="447.12" font-size="18" fill="#6645A5" text-anchor="middle" font-weight="bold">Actor</text>
+<rect x="34" y="482" width="138" height="78" rx="6" fill="#FFFFFF" stroke="#6645A5" stroke-width="1.4"/>
+<text x="103" y="526.1" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Environment</text>
+<rect x="294" y="482" width="138" height="78" rx="6" fill="#FFFFFF" stroke="#6645A5" stroke-width="1.4"/>
+<text x="363" y="526.1" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Q network</text>
+<path d="M294 501 L173 501" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<text x="233" y="488.76" font-size="14" fill="#6645A5" text-anchor="middle">Action</text>
+<path d="M172 539 L293 539" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<text x="233" y="560.76" font-size="14" fill="#6645A5" text-anchor="middle">State</text>
+<path d="M185 209 L185 389 L330 389 L330 481" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="125" y="306.76" font-size="14" fill="#285DA0" text-anchor="middle">Sync weights</text>
+<path d="M405 481 L405 385 L563 385 L563 328" fill="none" stroke="#496479" stroke-width="1.9" stroke-dasharray="6 5"/>
+<text x="518" y="409.76" font-size="14" fill="#496479" text-anchor="middle">Bundled mode</text>
+<rect x="652" y="482" width="237" height="78" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="770.5" y="526.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">Replay memory</text>
+<path d="M433 521 L651 521" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="548" y="505.1" font-size="15" fill="#00776E" text-anchor="middle">Store (s, a, r, s′)</text>
+<path d="M700 481 L700 427 L602 427 L602 328" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="647" y="451.1" font-size="15" fill="#285DA0" text-anchor="middle">(s, a)</text>
+<path d="M759 481 L759 178" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<text x="782" y="403.44" font-size="16" fill="#496479" text-anchor="middle">r</text>
+<path d="M835 481 L835 427 L918 427 L918 328" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="871" y="450.44" font-size="16" fill="#00776E" text-anchor="middle">s′</text>
+</g>
+</svg>

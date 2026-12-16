@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="306" viewBox="0 0 865 306" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to map states or state–action pairs to scalar or vector outputs</title>
+<desc id="desc">Three ways to map states or state–action pairs to scalar or vector outputs</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="139" y="33.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">State value</text>
+<rect x="48" y="125" width="182" height="78" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="139" y="159.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Approximator</text>
+<text x="139" y="179.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">weights w</text>
+<path d="M139 253 L139 204" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="139" y="282.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">s</text>
+<path d="M139 124 L139 86" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="139" y="71.44" font-size="16" fill="#00776E" text-anchor="middle">v̂(s, w)</text>
+<text x="425" y="33.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">One action value</text>
+<rect x="334" y="125" width="182" height="78" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="425" y="159.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Approximator</text>
+<text x="425" y="179.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">weights w</text>
+<path d="M381 253 L381 204" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="381" y="282.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">s</text>
+<path d="M469 253 L469 204" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="469" y="282.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">a</text>
+<path d="M425 124 L425 86" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="425" y="71.44" font-size="16" fill="#00776E" text-anchor="middle">q̂(s, a, w)</text>
+<text x="711" y="33.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">All action values</text>
+<rect x="620" y="125" width="182" height="78" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="711" y="159.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Approximator</text>
+<text x="711" y="179.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">weights w</text>
+<path d="M711 253 L711 204" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="711" y="282.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">s</text>
+<path d="M633 124 L633 86" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M711 124 L711 86" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M789 124 L789 86" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="711" y="71.1" font-size="15" fill="#00776E" text-anchor="middle">q̂(s, a₁, w)   …   q̂(s, aₘ, w)</text>
+</g>
+</svg>
