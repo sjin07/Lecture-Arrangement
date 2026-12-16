@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="762" height="360" viewBox="0 0 762 360" role="img" aria-labelledby="title desc">
+<title id="title">The lower GRU sends its hidden state upward and both layers carry their own state to the next step.</title>
+<desc id="desc">The lower GRU sends its hidden state upward and both layers carry their own state to the next step.</desc>
+<defs><marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+<marker id="arrow6645A5" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#6645A5"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Stacking recurrent layers</text>
+<text x="30" y="79.1" font-size="15" fill="#496479" text-anchor="start" font-weight="bold">Output</text>
+<text x="30" y="147.1" font-size="15" fill="#496479" text-anchor="start" font-weight="bold">Layer 2</text>
+<text x="30" y="227.1" font-size="15" fill="#496479" text-anchor="start" font-weight="bold">Layer 1</text>
+<text x="30" y="290.1" font-size="15" fill="#496479" text-anchor="start" font-weight="bold">Input</text>
+<text x="211" y="80.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">y₁</text>
+<path d="M211 116 L211 89" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="144" y="118" width="134" height="48" rx="6" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.4"/>
+<text x="211" y="147.44" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M211 196 L211 169" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="144" y="198" width="134" height="48" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="211" y="227.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M211 269 L211 249" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<text x="211" y="291.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">x₁</text>
+<path d="M281 142 L357 142" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<path d="M281 222 L357 222" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="427" y="80.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">y₂</text>
+<path d="M427 116 L427 89" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="360" y="118" width="134" height="48" rx="6" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.4"/>
+<text x="427" y="147.44" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M427 196 L427 169" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="360" y="198" width="134" height="48" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="427" y="227.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M427 269 L427 249" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<text x="427" y="291.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">x₂</text>
+<path d="M497 142 L573 142" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<path d="M497 222 L573 222" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="643" y="80.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">y₃</text>
+<path d="M643 116 L643 89" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="576" y="118" width="134" height="48" rx="6" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.4"/>
+<text x="643" y="147.44" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M643 196 L643 169" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<rect x="576" y="198" width="134" height="48" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="643" y="227.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M643 269 L643 249" fill="none" stroke="#496479" stroke-width="2" marker-end="url(#arrow496479)"/>
+<text x="643" y="291.12" font-size="18" fill="#172F46" text-anchor="middle" font-weight="bold">x₃</text>
+<path d="M24 312 L738 312" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="381" y="341.1" font-size="15" fill="#496479" text-anchor="middle">Horizontal arrows carry state through time. Vertical arrows pass information between layers.</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="311" viewBox="0 0 864 311" role="img" aria-labelledby="title desc">
+<title id="title">The encoder summarizes the input in a context vector that initializes the recurrent decoder.</title>
+<desc id="desc">The encoder summarizes the input in a context vector that initializes the recurrent decoder.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrow6645A5" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#6645A5"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Sequence-to-sequence prediction</text>
+<text x="212" y="75.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Encoder</text>
+<text x="659" y="75.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Decoder</text>
+<rect x="33" y="127" width="96" height="55" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="81" y="159.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M132 154 L160 154" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="81" y="238.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">x₁</text>
+<path d="M81 216 L81 184" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="163" y="127" width="96" height="55" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="211" y="159.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M262 154 L290 154" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="211" y="238.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">x₂</text>
+<path d="M211 216 L211 184" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="293" y="127" width="96" height="55" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="341" y="159.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M392 154 L476 154" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<text x="341" y="238.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">x₃</text>
+<path d="M341 216 L341 184" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="479" y="127" width="96" height="55" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="527" y="159.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M578 154 L606 154" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="527" y="108.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">y₁</text>
+<path d="M527 124 L527 115" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<rect x="609" y="127" width="96" height="55" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="657" y="159.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">GRU</text>
+<path d="M708 154 L736 154" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="657" y="108.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">y₂</text>
+<path d="M657 124 L657 115" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<rect x="739" y="127" width="96" height="55" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="787" y="159.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">GRU</text>
+<text x="787" y="108.78" font-size="17" fill="#172F46" text-anchor="middle" font-weight="bold">y₃</text>
+<path d="M787 124 L787 115" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<text x="434" y="125.1" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">Context</text>
+<text x="654" y="226.1" font-size="15" fill="#496479" text-anchor="middle">Generate the output sequence</text>
+<path d="M24 263 L840 263" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="432" y="292.1" font-size="15" fill="#496479" text-anchor="middle">The last encoder state initializes the decoder. The input and output lengths can differ.</text>
+</g>
+</svg>

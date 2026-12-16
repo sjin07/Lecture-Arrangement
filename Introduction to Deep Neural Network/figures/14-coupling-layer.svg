@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="305" viewBox="0 0 790 305" role="img" aria-labelledby="title desc">
+<title id="title">One part of the input passes through unchanged and sets the parameters of an invertible map on the other part.</title>
+<desc id="desc">One part of the input passes through unchanged and sets the parameters of an invertible map on the other part.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrow6645A5" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#6645A5"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">One coupling layer</text>
+<rect x="26" y="80" width="142" height="48" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="97" y="109.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Input A</text>
+<rect x="618" y="80" width="144" height="48" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="690" y="109.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Output A</text>
+<rect x="26" y="187" width="142" height="48" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="97" y="216.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Input B</text>
+<rect x="618" y="187" width="144" height="48" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="690" y="216.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Output B</text>
+<path d="M172 104 L290 104" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M497 104 L614 104" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="294" y="77" width="199" height="54" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="393.5" y="109.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Invertible map</text>
+<path d="M172 211 L614 211" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M392 211 L392 188" fill="none" stroke="#00776E" stroke-width="2"/>
+<circle cx="392" cy="211" r="4" fill="#00776E" stroke="#00776E" stroke-width="1.8"/>
+<rect x="303" y="154" width="178" height="34" rx="6" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.4"/>
+<text x="392" y="175.76" font-size="14" fill="#6645A5" text-anchor="middle" font-weight="bold">Parameters from B</text>
+<path d="M392 153 L392 133" fill="none" stroke="#6645A5" stroke-width="2" marker-end="url(#arrow6645A5)"/>
+<text x="524" y="236.76" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Unchanged</text>
+<path d="M24 257 L766 257" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="395" y="286.1" font-size="15" fill="#496479" text-anchor="middle">B passes through unchanged, so the inverse can reconstruct the same parameters to recover A.</text>
+</g>
+</svg>

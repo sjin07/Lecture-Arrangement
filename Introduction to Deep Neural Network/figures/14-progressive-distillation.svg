@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="316" viewBox="0 0 810 316" role="img" aria-labelledby="title desc">
+<title id="title">Distilling pairs of denoising updates reduces a four-step sampler to two steps and then one.</title>
+<desc id="desc">Distilling pairs of denoising updates reduces a four-step sampler to two steps and then one.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrow6645A5" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#6645A5"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Progressive distillation of a sampler</text>
+<text x="24" y="107.44" font-size="16" fill="#285DA0" text-anchor="start" font-weight="bold">Teacher</text>
+<path d="M218 102 L315 102" fill="none" stroke="#285DA0" stroke-width="2.5" marker-end="url(#arrow285DA0)"/>
+<circle cx="209" cy="102" r="7" fill="#E2EFFD" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M334 102 L431 102" fill="none" stroke="#285DA0" stroke-width="2.5" marker-end="url(#arrow285DA0)"/>
+<circle cx="325" cy="102" r="7" fill="#E2EFFD" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M450 102 L547 102" fill="none" stroke="#285DA0" stroke-width="2.5" marker-end="url(#arrow285DA0)"/>
+<circle cx="441" cy="102" r="7" fill="#E2EFFD" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M566 102 L663 102" fill="none" stroke="#285DA0" stroke-width="2.5" marker-end="url(#arrow285DA0)"/>
+<circle cx="557" cy="102" r="7" fill="#E2EFFD" stroke="#285DA0" stroke-width="2.5"/>
+<circle cx="673" cy="102" r="7" fill="#E2EFFD" stroke="#285DA0" stroke-width="2.5"/>
+<text x="735" y="107.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">4 steps</text>
+<text x="24" y="175.44" font-size="16" fill="#00776E" text-anchor="start" font-weight="bold">First student</text>
+<path d="M218 170 L431 170" fill="none" stroke="#00776E" stroke-width="2.5" marker-end="url(#arrow00776E)"/>
+<circle cx="209" cy="170" r="7" fill="#D8F4EE" stroke="#00776E" stroke-width="2.5"/>
+<path d="M450 170 L663 170" fill="none" stroke="#00776E" stroke-width="2.5" marker-end="url(#arrow00776E)"/>
+<circle cx="441" cy="170" r="7" fill="#D8F4EE" stroke="#00776E" stroke-width="2.5"/>
+<circle cx="673" cy="170" r="7" fill="#D8F4EE" stroke="#00776E" stroke-width="2.5"/>
+<text x="735" y="175.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">2 steps</text>
+<text x="24" y="243.44" font-size="16" fill="#6645A5" text-anchor="start" font-weight="bold">Second student</text>
+<path d="M218 238 L663 238" fill="none" stroke="#6645A5" stroke-width="2.5" marker-end="url(#arrow6645A5)"/>
+<circle cx="209" cy="238" r="7" fill="#F0EAFD" stroke="#6645A5" stroke-width="2.5"/>
+<circle cx="673" cy="238" r="7" fill="#F0EAFD" stroke="#6645A5" stroke-width="2.5"/>
+<text x="735" y="243.1" font-size="15" fill="#6645A5" text-anchor="middle" font-weight="bold">1 step</text>
+<text x="209" y="71.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Noise</text>
+<text x="673" y="71.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Sample</text>
+<path d="M24 268 L786 268" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="405" y="297.1" font-size="15" fill="#496479" text-anchor="middle">Each round trains one student update to approximate two consecutive teacher updates.</text>
+</g>
+</svg>

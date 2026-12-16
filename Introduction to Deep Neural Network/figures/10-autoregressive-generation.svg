@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="307" viewBox="0 0 810 307" role="img" aria-labelledby="title desc">
+<title id="title">A recurrent cell passes on its state and feeds each generated token into the next step.</title>
+<desc id="desc">A recurrent cell passes on its state and feeds each generated token into the next step.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Autoregressive generation</text>
+<text x="141" y="76.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Step 1</text>
+<rect x="65" y="104" width="152" height="54" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="141" y="136.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">RNN cell</text>
+<rect x="83" y="202" width="116" height="36" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="141" y="225.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Start</text>
+<path d="M141 200 L141 161" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M220 131 L324 131" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="272" y="116.76" font-size="14" fill="#285DA0" text-anchor="middle">state</text>
+<path d="M189 159 L189 181 L277 181 L277 220 L342 220" fill="none" stroke="#00776E" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow00776E)"/>
+<text x="403" y="76.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Step 2</text>
+<rect x="327" y="104" width="152" height="54" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="403" y="136.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">RNN cell</text>
+<rect x="345" y="202" width="116" height="36" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="403" y="225.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Hello</text>
+<path d="M403 200 L403 161" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M482 131 L586 131" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="534" y="116.76" font-size="14" fill="#285DA0" text-anchor="middle">state</text>
+<path d="M451 159 L451 181 L539 181 L539 220 L604 220" fill="none" stroke="#00776E" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow00776E)"/>
+<text x="665" y="76.1" font-size="15" fill="#496479" text-anchor="middle" font-weight="bold">Step 3</text>
+<rect x="589" y="104" width="152" height="54" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="665" y="136.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">RNN cell</text>
+<rect x="607" y="202" width="116" height="36" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="665" y="225.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">world</text>
+<path d="M665 200 L665 161" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M713 159 L762 193" fill="none" stroke="#00776E" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow00776E)"/>
+<text x="767" y="213.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">End</text>
+<path d="M24 259 L786 259" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="405" y="288.1" font-size="15" fill="#496479" text-anchor="middle">Every step reuses the same weights. The selected token becomes the input to the next step.</text>
+</g>
+</svg>
