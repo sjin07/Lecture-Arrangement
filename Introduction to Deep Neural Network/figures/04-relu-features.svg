@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="363" viewBox="0 0 856 363" role="img" aria-labelledby="title desc">
+<title id="title">Applying ReLU makes these points linearly separable</title>
+<desc id="desc">Applying ReLU makes these points linearly separable</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="181" y="28.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Input space</text>
+<text x="675" y="28.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Feature space</text>
+<path d="M38 180 L324 180" fill="none" stroke="#496479" stroke-width="1.45" marker-end="url(#arrow496479)"/>
+<path d="M181 303 L181 57" fill="none" stroke="#496479" stroke-width="1.45" marker-end="url(#arrow496479)"/>
+<text x="316" y="204.1" font-size="15" fill="#496479" text-anchor="middle">x₁</text>
+<text x="163" y="66.1" font-size="15" fill="#496479" text-anchor="middle">x₂</text>
+<path d="M545 267 L812 267" fill="none" stroke="#496479" stroke-width="1.5" marker-end="url(#arrow496479)"/>
+<path d="M594 298 L594 52" fill="none" stroke="#496479" stroke-width="1.5" marker-end="url(#arrow496479)"/>
+<text x="805" y="291.44" font-size="16" fill="#172F46" text-anchor="middle">h₁</text>
+<text x="574" y="56.44" font-size="16" fill="#172F46" text-anchor="middle">h₂</text>
+<path d="M58 183 L121 120 L241 120 L304 183" fill="none" stroke="#172F46" stroke-width="2.5"/>
+<path d="M594 146 L715 267" fill="none" stroke="#172F46" stroke-width="2.5"/>
+<path d="M78 77 L284 283" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M78 283 L284 77" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="167" y="240.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="589" y="262" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="114.8" y="211" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="589" y="236.59" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="236.6" y="210.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="614.41" y="262" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="140" y="125.8" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="602.31" y="176.09" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="177.8" y="138.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="627.72" y="226.91" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="206" y="123.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="671.28" y="240.22" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="242" y="167.8" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="662.81" y="262" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="111.8" y="168.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="589" y="190.61" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="231.2" y="135.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="684.59" y="262" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="115.4" y="138.4" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<rect x="589" y="163.99" width="10" height="10" rx="1" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="296.8" cy="155.4" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="735.57" cy="267" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="64.6" cy="145.2" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="594" cy="114.54" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="124" cy="90.6" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="626.67" cy="119.38" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="214" cy="88.2" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="719.84" cy="207.71" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="190.6" cy="90" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="694.43" cy="185.93" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="169.6" cy="99" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="664.18" cy="173.83" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="87.4" cy="92.4" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="594" cy="84.29" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="283.6" cy="97.8" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="780.34" cy="267" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="245.2" cy="89.4" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="750.09" cy="240.38" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="146.2" cy="84" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="655.71" cy="135.11" r="5.8" fill="#285DA0" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M349 181 L508 181" fill="none" stroke="#00776E" stroke-width="2.8" marker-end="url(#arrow00776E)"/>
+<text x="428" y="156.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">ReLU after W</text>
+<text x="181" y="336.76" font-size="14" fill="#496479" text-anchor="middle">A single line cannot separate the classes.</text>
+<text x="668" y="336.76" font-size="14" fill="#496479" text-anchor="middle">One line separates the classes.</text>
+</g>
+</svg>

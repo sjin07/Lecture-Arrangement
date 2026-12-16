@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="350" viewBox="0 0 850 350" role="img" aria-labelledby="title desc">
+<title id="title">Three examples in which a single linear decision boundary cannot separate the two classes</title>
+<desc id="desc">Three examples in which a single linear decision boundary cannot separate the two classes</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="145" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Opposite quadrants</text>
+<rect x="23" y="55" width="244" height="244" rx="0" fill="#FFEDDC" stroke="none" stroke-width="1.3"/>
+<rect x="23" y="177" width="122" height="122" rx="0" fill="#E2EFFD" stroke="none" stroke-width="1.3"/>
+<rect x="145" y="55" width="122" height="122" rx="0" fill="#E2EFFD" stroke="none" stroke-width="1.3"/>
+<path d="M23 177 L267 177" fill="none" stroke="#496479" stroke-width="1.3"/>
+<path d="M145 55 L145 299" fill="none" stroke="#496479" stroke-width="1.3"/>
+<text x="424" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Annulus</text>
+<rect x="302" y="55" width="244" height="244" rx="0" fill="#FFEDDC" stroke="none" stroke-width="1.3"/>
+<circle cx="424" cy="177" r="90" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.5"/>
+<circle cx="424" cy="177" r="45" fill="#FFEDDC" stroke="#285DA0" stroke-width="1.5"/>
+<path d="M302 177 L546 177" fill="none" stroke="#496479" stroke-width="1.3"/>
+<path d="M424 55 L424 299" fill="none" stroke="#496479" stroke-width="1.3"/>
+<text x="703" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Three clusters</text>
+<rect x="581" y="55" width="244" height="244" rx="0" fill="#FFEDDC" stroke="none" stroke-width="1.3"/>
+<circle cx="638" cy="117" r="31" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.5"/>
+<circle cx="765" cy="131" r="31" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.5"/>
+<circle cx="675" cy="237" r="31" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.5"/>
+<path d="M581 177 L825 177" fill="none" stroke="#496479" stroke-width="1.3"/>
+<path d="M703 55 L703 299" fill="none" stroke="#496479" stroke-width="1.3"/>
+<rect x="277" y="312" width="133" height="28" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="343.5" y="330.76" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Class 1</text>
+<rect x="440" y="312" width="133" height="28" rx="6" fill="#FFEDDC" stroke="#AD4823" stroke-width="1.4"/>
+<text x="506.5" y="330.76" font-size="14" fill="#AD4823" text-anchor="middle" font-weight="bold">Class 2</text>
+</g>
+</svg>

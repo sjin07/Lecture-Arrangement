@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="858" height="278" viewBox="0 0 858 278" role="img" aria-labelledby="title desc">
+<title id="title">Gradient descent on a quadratic with a small, moderate and excessively large learning rate</title>
+<desc id="desc">Gradient descent on a quadratic with a small, moderate and excessively large learning rate</desc>
+<defs><marker id="arrow90A9BE" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#90A9BE"/></marker>
+<marker id="arrowAD4823" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#AD4823"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="143" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Small steps</text>
+<path d="M21 238 L269 238" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<path d="M21 238 L21 50" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<text x="256" y="261.1" font-size="15" fill="#496479" text-anchor="middle">θ</text>
+<text x="52" y="63.76" font-size="14" fill="#496479" text-anchor="middle">L(θ)</text>
+<path d="M27 59 L29.32 65.69 L31.64 72.25 L33.96 78.67 L36.28 84.96 L38.6 91.11 L40.92 97.13 L43.24 103.01 L45.56 108.75 L47.88 114.36 L50.2 119.84 L52.52 125.18 L54.84 130.39 L57.16 135.46 L59.48 140.39 L61.8 145.19 L64.12 149.85 L66.44 154.38 L68.76 158.78 L71.08 163.04 L73.4 167.16 L75.72 171.15 L78.04 175 L80.36 178.72 L82.68 182.3 L85 185.75 L87.32 189.06 L89.64 192.24 L91.96 195.28 L94.28 198.19 L96.6 200.96 L98.92 203.6 L101.24 206.1 L103.56 208.46 L105.88 210.69 L108.2 212.79 L110.52 214.75 L112.84 216.58 L115.16 218.27 L117.48 219.82 L119.8 221.24 L122.12 222.52 L124.44 223.67 L126.76 224.69 L129.08 225.57 L131.4 226.31 L133.72 226.92 L136.04 227.39 L138.36 227.73 L140.68 227.93 L143 228 L145.32 227.93 L147.64 227.73 L149.96 227.39 L152.28 226.92 L154.6 226.31 L156.92 225.57 L159.24 224.69 L161.56 223.67 L163.88 222.52 L166.2 221.24 L168.52 219.82 L170.84 218.27 L173.16 216.58 L175.48 214.75 L177.8 212.79 L180.12 210.69 L182.44 208.46 L184.76 206.1 L187.08 203.6 L189.4 200.96 L191.72 198.19 L194.04 195.28 L196.36 192.24 L198.68 189.06 L201 185.75 L203.32 182.3 L205.64 178.72 L207.96 175 L210.28 171.15 L212.6 167.16 L214.92 163.04 L217.24 158.78 L219.56 154.38 L221.88 149.85 L224.2 145.19 L226.52 140.39 L228.84 135.46 L231.16 130.39 L233.48 125.18 L235.8 119.84 L238.12 114.36 L240.44 108.75 L242.76 103.01 L245.08 97.13 L247.4 91.11 L249.72 84.96 L252.04 78.67 L254.36 72.25 L256.68 65.69 L259 59" fill="none" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M195.2 193.78 L188.41 202.1" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="188.41" cy="202.1" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M188.41 202.1 L182.51 208.39" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="182.51" cy="208.39" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M182.51 208.39 L177.37 213.16" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="177.37" cy="213.16" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M177.37 213.16 L172.91 216.77" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="172.91" cy="216.77" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M172.91 216.77 L169.02 219.5" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="169.02" cy="219.5" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M169.02 219.5 L165.64 221.57" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="165.64" cy="221.57" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M165.64 221.57 L162.69 223.13" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="162.69" cy="223.13" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M162.69 223.13 L160.13 224.31" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="160.13" cy="224.31" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M160.13 224.31 L157.91 225.21" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="157.91" cy="225.21" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M157.91 225.21 L155.97 225.89" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="155.97" cy="225.89" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M155.97 225.89 L154.28 226.4" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="154.28" cy="226.4" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M154.28 226.4 L152.82 226.79" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="152.82" cy="226.79" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<circle cx="195.2" cy="193.78" r="5" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="429" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Convergence</text>
+<path d="M307 238 L555 238" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<path d="M307 238 L307 50" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<text x="542" y="261.1" font-size="15" fill="#496479" text-anchor="middle">θ</text>
+<text x="338" y="63.76" font-size="14" fill="#496479" text-anchor="middle">L(θ)</text>
+<path d="M313 59 L315.32 65.69 L317.64 72.25 L319.96 78.67 L322.28 84.96 L324.6 91.11 L326.92 97.13 L329.24 103.01 L331.56 108.75 L333.88 114.36 L336.2 119.84 L338.52 125.18 L340.84 130.39 L343.16 135.46 L345.48 140.39 L347.8 145.19 L350.12 149.85 L352.44 154.38 L354.76 158.78 L357.08 163.04 L359.4 167.16 L361.72 171.15 L364.04 175 L366.36 178.72 L368.68 182.3 L371 185.75 L373.32 189.06 L375.64 192.24 L377.96 195.28 L380.28 198.19 L382.6 200.96 L384.92 203.6 L387.24 206.1 L389.56 208.46 L391.88 210.69 L394.2 212.79 L396.52 214.75 L398.84 216.58 L401.16 218.27 L403.48 219.82 L405.8 221.24 L408.12 222.52 L410.44 223.67 L412.76 224.69 L415.08 225.57 L417.4 226.31 L419.72 226.92 L422.04 227.39 L424.36 227.73 L426.68 227.93 L429 228 L431.32 227.93 L433.64 227.73 L435.96 227.39 L438.28 226.92 L440.6 226.31 L442.92 225.57 L445.24 224.69 L447.56 223.67 L449.88 222.52 L452.2 221.24 L454.52 219.82 L456.84 218.27 L459.16 216.58 L461.48 214.75 L463.8 212.79 L466.12 210.69 L468.44 208.46 L470.76 206.1 L473.08 203.6 L475.4 200.96 L477.72 198.19 L480.04 195.28 L482.36 192.24 L484.68 189.06 L487 185.75 L489.32 182.3 L491.64 178.72 L493.96 175 L496.28 171.15 L498.6 167.16 L500.92 163.04 L503.24 158.78 L505.56 154.38 L507.88 149.85 L510.2 145.19 L512.52 140.39 L514.84 135.46 L517.16 130.39 L519.48 125.18 L521.8 119.84 L524.12 114.36 L526.44 108.75 L528.76 103.01 L531.08 97.13 L533.4 91.11 L535.72 84.96 L538.04 78.67 L540.36 72.25 L542.68 65.69 L545 59" fill="none" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M481.2 193.78 L454.06 220.12" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="454.06" cy="220.12" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M454.06 220.12 L441.03 226.18" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="441.03" cy="226.18" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M441.03 226.18 L434.77 227.58" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="434.77" cy="227.58" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M434.77 227.58 L431.77 227.9" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="431.77" cy="227.9" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M431.77 227.9 L430.33 227.98" fill="none" stroke="#AD4823" stroke-width="2"/>
+<circle cx="430.33" cy="227.98" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<circle cx="481.2" cy="193.78" r="5" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="715" y="31.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Overshooting</text>
+<path d="M593 238 L841 238" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<path d="M593 238 L593 50" fill="none" stroke="#90A9BE" stroke-width="1.5" marker-end="url(#arrow90A9BE)"/>
+<text x="828" y="261.1" font-size="15" fill="#496479" text-anchor="middle">θ</text>
+<text x="624" y="63.76" font-size="14" fill="#496479" text-anchor="middle">L(θ)</text>
+<path d="M599 59 L601.32 65.69 L603.64 72.25 L605.96 78.67 L608.28 84.96 L610.6 91.11 L612.92 97.13 L615.24 103.01 L617.56 108.75 L619.88 114.36 L622.2 119.84 L624.52 125.18 L626.84 130.39 L629.16 135.46 L631.48 140.39 L633.8 145.19 L636.12 149.85 L638.44 154.38 L640.76 158.78 L643.08 163.04 L645.4 167.16 L647.72 171.15 L650.04 175 L652.36 178.72 L654.68 182.3 L657 185.75 L659.32 189.06 L661.64 192.24 L663.96 195.28 L666.28 198.19 L668.6 200.96 L670.92 203.6 L673.24 206.1 L675.56 208.46 L677.88 210.69 L680.2 212.79 L682.52 214.75 L684.84 216.58 L687.16 218.27 L689.48 219.82 L691.8 221.24 L694.12 222.52 L696.44 223.67 L698.76 224.69 L701.08 225.57 L703.4 226.31 L705.72 226.92 L708.04 227.39 L710.36 227.73 L712.68 227.93 L715 228 L717.32 227.93 L719.64 227.73 L721.96 227.39 L724.28 226.92 L726.6 226.31 L728.92 225.57 L731.24 224.69 L733.56 223.67 L735.88 222.52 L738.2 221.24 L740.52 219.82 L742.84 218.27 L745.16 216.58 L747.48 214.75 L749.8 212.79 L752.12 210.69 L754.44 208.46 L756.76 206.1 L759.08 203.6 L761.4 200.96 L763.72 198.19 L766.04 195.28 L768.36 192.24 L770.68 189.06 L773 185.75 L775.32 182.3 L777.64 178.72 L779.96 175 L782.28 171.15 L784.6 167.16 L786.92 163.04 L789.24 158.78 L791.56 154.38 L793.88 149.85 L796.2 145.19 L798.52 140.39 L800.84 135.46 L803.16 130.39 L805.48 125.18 L807.8 119.84 L810.12 114.36 L812.44 108.75 L814.76 103.01 L817.08 97.13 L819.4 91.11 L821.72 84.96 L824.04 78.67 L826.36 72.25 L828.68 65.69 L831 59" fill="none" stroke="#285DA0" stroke-width="2.5"/>
+<path d="M767.2 193.78 L651.84 177.89" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="651.84" cy="177.89" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M651.84 177.89 L791.43 154.64" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="791.43" cy="154.64" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M791.43 154.64 L622.52 120.6" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="622.52" cy="120.6" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<path d="M622.52 120.6 L826.9 70.75" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+<circle cx="826.9" cy="70.75" r="2.7" fill="#AD4823" stroke="#AD4823" stroke-width="1"/>
+<circle cx="767.2" cy="193.78" r="5" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+</g>
+</svg>

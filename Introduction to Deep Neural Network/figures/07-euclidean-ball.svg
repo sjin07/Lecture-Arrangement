@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="543" height="354" viewBox="0 0 543 354" role="img" aria-labelledby="title desc">
+<title id="title">A loss contour touches the circular constraint away from either axis</title>
+<desc id="desc">A loss contour touches the circular constraint away from either axis</desc>
+<defs><marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+<marker id="arrowAD4823" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#AD4823"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="245" cy="177" r="101" fill="#E2EFFD" stroke="#285DA0" stroke-width="2"/>
+<circle cx="245" cy="177" r="63" fill="#FFFFFF" stroke="#90A9BE" stroke-width="1.6"/>
+<path d="M30 177 L460 177" fill="none" stroke="#496479" stroke-width="1.45" marker-end="url(#arrow496479)"/>
+<path d="M245 325 L245 29" fill="none" stroke="#496479" stroke-width="1.45" marker-end="url(#arrow496479)"/>
+<text x="452" y="201.1" font-size="15" fill="#496479" text-anchor="middle">w₁</text>
+<text x="227" y="38.1" font-size="15" fill="#496479" text-anchor="middle">w₂</text>
+<path d="M231.6 40.7 L460.6 212.45" fill="none" stroke="#AD4823" stroke-width="2.5"/>
+<circle cx="305.6" cy="96.2" r="6" fill="#AD4823" stroke="#FFFFFF" stroke-width="1.4"/>
+<text x="73" y="48.12" font-size="18" fill="#285DA0" text-anchor="middle" font-weight="bold">L₂ ball</text>
+<text x="419" y="65.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Tangency</text>
+<path d="M410 75 L380 96.2 L313.6 96.2" fill="none" stroke="#AD4823" stroke-width="1.3" stroke-dasharray="6 5" marker-end="url(#arrowAD4823)"/>
+<text x="414" y="313.1" font-size="15" fill="#496479" text-anchor="middle">Both weights nonzero</text>
+</g>
+</svg>

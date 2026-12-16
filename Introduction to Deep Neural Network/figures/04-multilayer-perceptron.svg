@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="323" viewBox="0 0 690 323" role="img" aria-labelledby="title desc">
+<title id="title">Fully connected network with three inputs, two hidden layers of width four and one output</title>
+<desc id="desc">Fully connected network with three inputs, two hidden layers of width four and one output</desc>
+<defs><marker id="arrow90A9BE" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#90A9BE"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="47" y="31" width="88" height="258" rx="13" fill="#FFEDDC" stroke="none" stroke-width="1.3"/>
+<text x="91" y="310.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Input</text>
+<rect x="215" y="31" width="88" height="258" rx="13" fill="#E2EFFD" stroke="none" stroke-width="1.3"/>
+<text x="259" y="310.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Hidden 1</text>
+<path d="M91 99 L238.35 71.81" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 99 L238.35 126.19" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 99 L240.63 181.83" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 99 L243.57 239.76" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 161 L240.63 78.17" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 161 L238.35 133.81" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 161 L238.35 188.19" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 161 L240.63 243.83" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 223 L243.57 82.24" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 223 L240.63 140.17" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 223 L238.35 195.81" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M91 223 L238.35 250.19" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<rect x="383" y="31" width="88" height="258" rx="13" fill="#E2EFFD" stroke="none" stroke-width="1.3"/>
+<text x="427" y="310.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Hidden 2</text>
+<path d="M259 68 L406 68" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 68 L407.3 122.73" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 68 L410.1 179.53" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 68 L412.92 238.42" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 130 L407.3 75.27" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 130 L406 130" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 130 L407.3 184.73" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 130 L410.1 241.53" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 192 L410.1 80.47" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 192 L407.3 137.27" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 192 L406 192" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 192 L407.3 246.73" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 254 L412.92 83.58" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 254 L410.1 142.47" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 254 L407.3 199.27" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M259 254 L406 254" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<rect x="551" y="31" width="88" height="258" rx="13" fill="#D8F4EE" stroke="none" stroke-width="1.3"/>
+<text x="595" y="310.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Output</text>
+<path d="M427 68 L576.63 150.83" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M427 130 L574.35 157.19" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M427 192 L574.35 164.81" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<path d="M427 254 L576.63 171.17" fill="none" stroke="#90A9BE" stroke-width="1.3" marker-end="url(#arrow90A9BE)"/>
+<circle cx="91" cy="99" r="20" fill="#FFFFFF" stroke="#AD4823" stroke-width="2"/>
+<text x="91" y="104.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">x₁</text>
+<circle cx="91" cy="161" r="20" fill="#FFFFFF" stroke="#AD4823" stroke-width="2"/>
+<text x="91" y="166.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">x₂</text>
+<circle cx="91" cy="223" r="20" fill="#FFFFFF" stroke="#AD4823" stroke-width="2"/>
+<text x="91" y="228.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">x₃</text>
+<circle cx="259" cy="68" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="259" cy="130" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="259" cy="192" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="259" cy="254" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="427" cy="68" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="427" cy="130" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="427" cy="192" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="427" cy="254" r="20" fill="#FFFFFF" stroke="#285DA0" stroke-width="2"/>
+<circle cx="595" cy="161" r="20" fill="#FFFFFF" stroke="#00776E" stroke-width="2"/>
+<text x="595" y="166.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">y</text>
+</g>
+</svg>
