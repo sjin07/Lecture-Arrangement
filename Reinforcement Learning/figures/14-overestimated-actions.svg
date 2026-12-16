@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="795" height="315" viewBox="0 0 795 315" role="img" aria-labelledby="title desc">
+<title id="title">An estimate of eight for action B makes it beat action A even though its true value is two units lower.</title>
+<desc id="desc">An estimate of eight for action B makes it beat action A even though its true value is two units lower.</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">How an inflated estimate changes the chosen action</text>
+<rect x="28" y="60" width="141" height="41" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="98.5" y="85.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Action</text>
+<rect x="169" y="60" width="167" height="41" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="252.5" y="85.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">True value</text>
+<rect x="336" y="60" width="181" height="41" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="426.5" y="85.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Estimated value</text>
+<rect x="517" y="60" width="248" height="41" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="641" y="85.94" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Consequence</text>
+<rect x="28" y="101" width="141" height="41" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="98.5" y="126.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">A</text>
+<rect x="169" y="101" width="167" height="41" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="252.5" y="126.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">6</text>
+<rect x="336" y="101" width="181" height="41" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="426.5" y="126.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">6</text>
+<rect x="517" y="101" width="248" height="41" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="641" y="126.94" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Best true return</text>
+<rect x="28" y="142" width="141" height="41" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="98.5" y="167.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">B</text>
+<rect x="169" y="142" width="167" height="41" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="252.5" y="167.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">4</text>
+<rect x="336" y="142" width="181" height="41" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="426.5" y="167.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">8</text>
+<rect x="517" y="142" width="248" height="41" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="641" y="167.94" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Greedy choice</text>
+<rect x="28" y="183" width="141" height="41" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="98.5" y="208.94" font-size="16" fill="#172F46" text-anchor="middle">C</text>
+<rect x="169" y="183" width="167" height="41" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="252.5" y="208.94" font-size="16" fill="#172F46" text-anchor="middle">2</text>
+<rect x="336" y="183" width="181" height="41" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="426.5" y="208.94" font-size="16" fill="#172F46" text-anchor="middle">3</text>
+<rect x="517" y="183" width="248" height="41" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="641" y="208.94" font-size="16" fill="#172F46" text-anchor="middle">Neither maximum</text>
+<rect x="28" y="60" width="737" height="164" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<text x="397" y="252.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">Choosing B instead of A costs 6 − 4 = 2 units of expected return.</text>
+<path d="M24 267 L771 267" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="397.5" y="295.68" font-size="13.75" fill="#496479" text-anchor="middle">Illustrative values. With a fixed dataset, the policy cannot collect new outcomes to correct its estimate of B.</text>
+</g>
+</svg>

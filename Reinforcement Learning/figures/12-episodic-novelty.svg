@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="328" viewBox="0 0 840 328" role="img" aria-labelledby="title desc">
+<title id="title">NGU combines a within-episode novelty score with a longer-term signal from a predictor trained across episodes.</title>
+<desc id="desc">NGU combines a within-episode novelty score with a longer-term signal from a predictor trained across episodes.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34.8" font-size="20" fill="#172F46" text-anchor="start" font-weight="bold">Never Give Up  ·  Two timescales of novelty</text>
+<rect x="27" y="116" width="150" height="66" rx="6" fill="#F2F6FA" stroke="#172F46" stroke-width="1.4"/>
+<text x="102" y="154.44" font-size="16" fill="#172F46" text-anchor="middle" font-weight="bold">Observation</text>
+<rect x="241" y="58" width="321" height="78" rx="6" fill="#D8F4EE" stroke="#00776E" stroke-width="1.3"/>
+<text x="401" y="90.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Episode memory</text>
+<text x="401" y="116.76" font-size="14" fill="#172F46" text-anchor="middle">How close are recent neighbors?</text>
+<path d="M180 149 L208 149 L208 97 L238 97" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M565 97 L607 97 L607 136 L646 136" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<rect x="241" y="170" width="321" height="78" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="401" y="202.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Lifelong prediction error</text>
+<text x="401" y="228.76" font-size="14" fill="#172F46" text-anchor="middle">How familiar is this across episodes?</text>
+<path d="M180 149 L208 149 L208 209 L238 209" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M565 209 L607 209 L607 163 L646 163" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="649" y="110" width="166" height="79" rx="6" fill="#F0EAFD" stroke="#6645A5" stroke-width="1.4"/>
+<text x="732" y="144.94" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">Combined</text>
+<text x="732" y="164.94" font-size="16" fill="#6645A5" text-anchor="middle" font-weight="bold">novelty bonus</text>
+<path d="M24 280 L816 280" fill="none" stroke="#D0DEE8" stroke-width="1"/>
+<text x="420" y="308.81" font-size="14.15" fill="#496479" text-anchor="middle">A new episode clears the neighbor memory. The prediction network keeps what it has learned across episodes.</text>
+</g>
+</svg>
