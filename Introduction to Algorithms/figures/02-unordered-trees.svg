@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="272" viewBox="0 0 775 272" role="img" aria-labelledby="title desc">
+<title id="title">Swapping the two subtrees at A preserves the unordered tree, with C and D under B and F under E</title>
+<desc id="desc">Swapping the two subtrees at A preserves the unordered tree, with C and D under B and F under E</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M191 44 L109 132" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M191 44 L273 132" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M109 132 L64 220" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M109 132 L154 220" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M273 132 L273 220" fill="none" stroke="#496479" stroke-width="2"/>
+<circle cx="191" cy="44" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="191" y="49.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="109" cy="132" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="109" y="137.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="273" cy="132" r="21" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="273" y="137.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="64" cy="220" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="64" y="225.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="154" cy="220" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="154" y="225.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="273" cy="220" r="21" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="273" y="225.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">F</text>
+<path d="M582 44 L664 132" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M582 44 L500 132" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M664 132 L619 220" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M664 132 L709 220" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M500 132 L500 220" fill="none" stroke="#496479" stroke-width="2"/>
+<circle cx="582" cy="44" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="582" y="49.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="664" cy="132" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="664" y="137.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="500" cy="132" r="21" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="500" y="137.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="619" cy="220" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="619" y="225.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="709" cy="220" r="21" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.8"/>
+<text x="709" y="225.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="500" cy="220" r="21" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="500" y="225.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">F</text>
+<text x="386" y="144.2" font-size="30" fill="#172F46" text-anchor="middle" font-weight="bold">=</text>
+</g>
+</svg>

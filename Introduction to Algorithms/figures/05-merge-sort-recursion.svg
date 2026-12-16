@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="818" height="411" viewBox="0 0 818 411" role="img" aria-labelledby="title desc">
+<title id="title">Each level of the merge sort recursion tree costs cn and the final level contains n leaves</title>
+<desc id="desc">Each level of the merge sort recursion tree costs cn and the final level contains n leaves</desc>
+<defs><marker id="arrow90A9BE" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#90A9BE"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="69" y="28.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Depth</text>
+<text x="724" y="28.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Level cost</text>
+<text x="69" y="72.44" font-size="16" fill="#496479" text-anchor="middle" font-weight="bold">0</text>
+<path d="M371 84 L246.5 133" fill="none" stroke="#496479" stroke-width="1.6"/>
+<path d="M371 84 L495.5 133" fill="none" stroke="#496479" stroke-width="1.6"/>
+<rect x="328" y="49" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="371" y="72.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn</text>
+<path d="M623 67 L683 67" fill="none" stroke="#90A9BE" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow90A9BE)"/>
+<text x="724" y="72.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">cn</text>
+<text x="69" y="156.44" font-size="16" fill="#496479" text-anchor="middle" font-weight="bold">1</text>
+<path d="M246.5 168 L184.25 217" fill="none" stroke="#496479" stroke-width="1.6"/>
+<path d="M246.5 168 L308.75 217" fill="none" stroke="#496479" stroke-width="1.6"/>
+<rect x="203.5" y="133" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="246.5" y="156.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 2</text>
+<path d="M495.5 168 L433.25 217" fill="none" stroke="#496479" stroke-width="1.6"/>
+<path d="M495.5 168 L557.75 217" fill="none" stroke="#496479" stroke-width="1.6"/>
+<rect x="452.5" y="133" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="495.5" y="156.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 2</text>
+<path d="M623 151 L683 151" fill="none" stroke="#90A9BE" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow90A9BE)"/>
+<text x="724" y="156.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">cn</text>
+<text x="69" y="240.44" font-size="16" fill="#496479" text-anchor="middle" font-weight="bold">2</text>
+<path d="M184.25 252 L153.12 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M184.25 252 L215.38 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="141.25" y="217" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="184.25" y="240.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 4</text>
+<path d="M308.75 252 L277.62 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M308.75 252 L339.88 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="265.75" y="217" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="308.75" y="240.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 4</text>
+<path d="M433.25 252 L402.12 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M433.25 252 L464.38 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="390.25" y="217" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="433.25" y="240.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 4</text>
+<path d="M557.75 252 L526.62 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M557.75 252 L588.88 285" fill="none" stroke="#496479" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="514.75" y="217" width="86" height="36" rx="6" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.4"/>
+<text x="557.75" y="240.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">cn / 4</text>
+<path d="M623 235 L683 235" fill="none" stroke="#90A9BE" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow90A9BE)"/>
+<text x="724" y="240.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">cn</text>
+<text x="69" y="350.44" font-size="16" fill="#496479" text-anchor="middle" font-weight="bold">lg n</text>
+<path d="M153.12 300 L153.12 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="153.12" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="153.12" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M215.38 300 L215.38 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="215.38" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="215.38" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M277.62 300 L277.62 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="277.62" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="277.62" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M339.88 300 L339.88 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="339.88" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="339.88" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<text x="402.12" y="353.84" font-size="26" fill="#496479" text-anchor="middle">…</text>
+<path d="M464.38 300 L464.38 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="464.38" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="464.38" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M526.62 300 L526.62 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="526.62" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="526.62" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M588.88 300 L588.88 328" fill="none" stroke="#90A9BE" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="588.88" cy="345" r="16" fill="#D8F4EE" stroke="#00776E" stroke-width="1.8"/>
+<text x="588.88" y="350.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">c</text>
+<path d="M623 345 L683 345" fill="none" stroke="#90A9BE" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow90A9BE)"/>
+<text x="724" y="350.78" font-size="17" fill="#00776E" text-anchor="middle" font-weight="bold">cn</text>
+<text x="372" y="393.44" font-size="16" fill="#496479" text-anchor="middle">n leaves</text>
+</g>
+</svg>

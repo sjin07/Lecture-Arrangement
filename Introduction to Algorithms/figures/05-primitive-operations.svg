@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="643" height="303" viewBox="0 0 643 303" role="img" aria-labelledby="title desc">
+<title id="title">Primitive operations in the unit-cost model, from memory access to allocation</title>
+<desc id="desc">Primitive operations in the unit-cost model, from memory access to allocation</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="19" y="15" width="294" height="34" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="37.44" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Operation</text>
+<rect x="313" y="15" width="311" height="34" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="37.44" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Examples</text>
+<rect x="19" y="49" width="294" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="71.44" font-size="16" fill="#172F46" text-anchor="middle">Memory access</text>
+<rect x="313" y="49" width="311" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="71.44" font-size="16" fill="#172F46" text-anchor="middle">Load or store a word</text>
+<rect x="19" y="83" width="294" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="105.44" font-size="16" fill="#172F46" text-anchor="middle">Variable assignment</text>
+<rect x="313" y="83" width="311" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="105.44" font-size="16" fill="#172F46" text-anchor="middle">=</text>
+<rect x="19" y="117" width="294" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="139.44" font-size="16" fill="#172F46" text-anchor="middle">Integer arithmetic</text>
+<rect x="313" y="117" width="311" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="139.44" font-size="16" fill="#172F46" text-anchor="middle">+   −   *   /   %   ++   --</text>
+<rect x="19" y="151" width="294" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="173.44" font-size="16" fill="#172F46" text-anchor="middle">Logical operations</text>
+<rect x="313" y="151" width="311" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="173.44" font-size="16" fill="#172F46" text-anchor="middle">&amp;&amp;     ||     !</text>
+<rect x="19" y="185" width="294" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="207.44" font-size="16" fill="#172F46" text-anchor="middle">Bitwise operations</text>
+<rect x="313" y="185" width="311" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="207.44" font-size="16" fill="#172F46" text-anchor="middle">&amp;     |     ^     ~</text>
+<rect x="19" y="219" width="294" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="241.44" font-size="16" fill="#172F46" text-anchor="middle">Comparisons</text>
+<rect x="313" y="219" width="311" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="241.44" font-size="16" fill="#172F46" text-anchor="middle">==   !=   &lt;   &lt;=   &gt;=   &gt;</text>
+<rect x="19" y="253" width="294" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="166" y="275.44" font-size="16" fill="#172F46" text-anchor="middle">Allocation and release</text>
+<rect x="313" y="253" width="311" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="468.5" y="275.44" font-size="16" fill="#172F46" text-anchor="middle">new     delete</text>
+<rect x="19" y="15" width="605" height="272" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>
