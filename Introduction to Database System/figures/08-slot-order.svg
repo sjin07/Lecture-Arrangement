@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="285" viewBox="0 0 902 285" role="img" aria-labelledby="title desc">
+<title id="title">Offsets 4000, 3850 and 3900 give key order 30, 40 and 50 independently of physical order</title>
+<desc id="desc">Offsets 4000, 3850 and 3900 give key order 30, 40 and 50 independently of physical order</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+<marker id="arrowAD4823" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#AD4823"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="76" width="101" height="48" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="70.5" y="105.1" font-size="15" fill="#172F46" text-anchor="middle">Count  3</text>
+<rect x="121" y="76" width="80" height="48" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="161" y="105.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">4000</text>
+<rect x="201" y="76" width="80" height="48" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="241" y="105.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">3850</text>
+<rect x="281" y="76" width="80" height="48" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321" y="105.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">3900</text>
+<rect x="361" y="76" width="142" height="48" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="432" y="105.1" font-size="15" fill="#172F46" text-anchor="middle">Free</text>
+<rect x="503" y="76" width="121" height="48" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="563.5" y="105.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Key 40</text>
+<rect x="624" y="76" width="142" height="48" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="695" y="105.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Key 50</text>
+<rect x="766" y="76" width="116" height="48" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="824" y="105.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Key 30</text>
+<rect x="20" y="76" width="862" height="48" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<text x="237" y="29.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Slots ordered by key</text>
+<text x="688" y="29.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Records in physical order</text>
+<text x="161" y="60.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">30</text>
+<text x="241" y="60.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">40</text>
+<text x="321" y="60.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">50</text>
+<text x="503" y="149.76" font-size="14" fill="#496479" text-anchor="middle">3850</text>
+<text x="624" y="149.76" font-size="14" fill="#496479" text-anchor="middle">3900</text>
+<text x="766" y="149.76" font-size="14" fill="#496479" text-anchor="middle">4000</text>
+<text x="882" y="149.76" font-size="14" fill="#496479" text-anchor="middle">4048</text>
+<path d="M161 124 L161 254 L824 254 L824 125" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M241 124 L241 191 L563 191 L563 125" fill="none" stroke="#00776E" stroke-width="2" marker-end="url(#arrow00776E)"/>
+<path d="M321 124 L321 222 L695 222 L695 125" fill="none" stroke="#AD4823" stroke-width="2" marker-end="url(#arrowAD4823)"/>
+</g>
+</svg>

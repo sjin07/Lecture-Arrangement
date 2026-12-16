@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="307" viewBox="0 0 985 307" role="img" aria-labelledby="title desc">
+<title id="title">After removing Singh and Wu, redistribute Kim to the right leaf.</title>
+<desc id="desc">After removing Singh and Wu, redistribute Kim to the right leaf.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="492.5" y="30.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">After removing Singh and Wu, redistribute Kim to the right leaf.</text>
+<path d="M239.8 190 L103.3 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M297.9 190 L297.9 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M356 190 L492.5 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="210.75" y="152" width="87.15" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="254.32" y="176.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="297.9" y="152" width="87.15" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="341.47" y="176.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="210.75" y="152" width="174.3" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M751.9 190 L687.1 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M816.9 190 L881.7 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="719.4" y="152" width="130" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="784.4" y="176.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="719.4" y="152" width="130" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M492.5 96 L297.9 151" fill="none" stroke="#496479" stroke-width="1.8" marker-end="url(#arrow496479)"/>
+<path d="M492.5 96 L784.4 151" fill="none" stroke="#496479" stroke-width="1.8" marker-end="url(#arrow496479)"/>
+<rect x="410.5" y="57" width="164" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="492.5" y="81.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="410.5" y="57" width="164" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="20" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="61.65" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Adams</text>
+<rect x="103.3" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="144.95" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Brandt</text>
+<rect x="20" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M187.6 266 L213.6 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="214.6" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="256.25" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="297.9" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="339.55" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Crick</text>
+<rect x="214.6" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M382.2 266 L408.2 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="409.2" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="450.85" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="492.5" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="534.15" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">El Said</text>
+<rect x="409.2" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M576.8 266 L602.8 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="603.8" y="247" width="83.3" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="645.45" y="271.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="687.1" y="247" width="83.3" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="728.75" y="271.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Katz</text>
+<rect x="603.8" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M771.4 266 L797.4 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="798.4" y="247" width="83.3" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="840.05" y="271.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="881.7" y="247" width="83.3" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="923.35" y="271.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Mozart</text>
+<rect x="798.4" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

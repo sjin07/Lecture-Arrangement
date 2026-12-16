@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="529" height="236" viewBox="0 0 529 236" role="img" aria-labelledby="title desc">
+<title id="title">Alice and Carol share a phone and address in the example relation</title>
+<desc id="desc">Alice and Carol share a phone and address in the example relation</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="16" width="118" height="34" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="38.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="134" y="16" width="154" height="34" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="38.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">phone</text>
+<rect x="288" y="16" width="225" height="34" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="38.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">address</text>
+<rect x="16" y="50" width="118" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="72.1" font-size="15" fill="#172F46" text-anchor="middle">Alice</text>
+<rect x="134" y="50" width="154" height="34" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="72.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">123-4567</text>
+<rect x="288" y="50" width="225" height="34" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="72.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">10 Main St.</text>
+<rect x="16" y="84" width="118" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="106.1" font-size="15" fill="#172F46" text-anchor="middle">Bob</text>
+<rect x="134" y="84" width="154" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="106.1" font-size="15" fill="#172F46" text-anchor="middle">987-6543</text>
+<rect x="288" y="84" width="225" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="106.1" font-size="15" fill="#172F46" text-anchor="middle">20 Oak St.</text>
+<rect x="16" y="118" width="118" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="140.1" font-size="15" fill="#172F46" text-anchor="middle">Alice</text>
+<rect x="134" y="118" width="154" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="140.1" font-size="15" fill="#172F46" text-anchor="middle">555-7890</text>
+<rect x="288" y="118" width="225" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="140.1" font-size="15" fill="#172F46" text-anchor="middle">30 Pine St.</text>
+<rect x="16" y="152" width="118" height="34" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="174.1" font-size="15" fill="#172F46" text-anchor="middle">Carol</text>
+<rect x="134" y="152" width="154" height="34" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="174.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">123-4567</text>
+<rect x="288" y="152" width="225" height="34" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="174.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">10 Main St.</text>
+<rect x="16" y="186" width="118" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="75" y="208.1" font-size="15" fill="#172F46" text-anchor="middle">NULL</text>
+<rect x="134" y="186" width="154" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="208.1" font-size="15" fill="#172F46" text-anchor="middle">310-3003</text>
+<rect x="288" y="186" width="225" height="34" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="400.5" y="208.1" font-size="15" fill="#172F46" text-anchor="middle">40 1st St.</text>
+<rect x="16" y="16" width="497" height="204" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

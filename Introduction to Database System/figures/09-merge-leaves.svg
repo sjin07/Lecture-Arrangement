@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="307" viewBox="0 0 985 307" role="img" aria-labelledby="title desc">
+<title id="title">Merge the last two leaves. Remove the obsolete separator.</title>
+<desc id="desc">Merge the last two leaves. Remove the obsolete separator.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="492.5" y="30.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Merge the last two leaves. Remove the obsolete separator.</text>
+<path d="M308.44 190 L103.3 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M366.28 190 L297.9 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M424.12 190 L492.5 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M481.96 190 L687.1 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="279.52" y="152" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="318.08" y="176.32" font-size="15.66" fill="#285DA0" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="356.64" y="152" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="395.2" y="176.1" font-size="14.99" fill="#285DA0" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="433.76" y="152" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="472.32" y="176.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="279.52" y="152" width="231.36" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M881.7 190 L881.7 246" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="816.7" y="152" width="130" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="881.7" y="176.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">Srinivasan</text>
+<rect x="816.7" y="152" width="130" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M492.5 96 L395.2 151" fill="none" stroke="#496479" stroke-width="1.8" marker-end="url(#arrow496479)"/>
+<path d="M492.5 96 L881.7 151" fill="none" stroke="#496479" stroke-width="1.8" marker-end="url(#arrow496479)"/>
+<rect x="410.5" y="57" width="164" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="492.5" y="81.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Mozart</text>
+<rect x="410.5" y="57" width="164" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="20" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="61.65" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Adams</text>
+<rect x="103.3" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="144.95" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Brandt</text>
+<rect x="20" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M187.6 266 L213.6 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="214.6" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="256.25" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="297.9" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="339.55" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Crick</text>
+<rect x="214.6" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M382.2 266 L408.2 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="409.2" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="450.85" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="492.5" y="247" width="83.3" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="534.15" y="271.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">El Said</text>
+<rect x="409.2" y="247" width="166.6" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M576.8 266 L602.8 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="603.8" y="247" width="166.6" height="38" rx="1" fill="#D8F4EE" stroke="#00776E" stroke-width="1.4"/>
+<text x="687.1" y="270.76" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Gold · Katz · Kim</text>
+<path d="M771.4 266 L797.4 266" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="798.4" y="247" width="166.6" height="38" rx="1" fill="#FFEDDC" stroke="#AD4823" stroke-width="1.4"/>
+<text x="881.7" y="270.76" font-size="14" fill="#AD4823" text-anchor="middle" font-weight="bold">Mozart · Singh · Wu</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="197" viewBox="0 0 775 197" role="img" aria-labelledby="title desc">
+<title id="title">The full root has keys 8, 10 and 12 above four linked leaves</title>
+<desc id="desc">The full root has keys 8, 10 and 12 above four linked leaves</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="388" y="27.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Insert 3 into the first leaf</text>
+<path d="M338.75 80 L101.38 136" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M371.25 80 L292.12 136" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M403.75 80 L482.88 136" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M436.25 80 L673.62 136" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="322.5" y="42" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="344.17" y="66.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">8</text>
+<rect x="365.83" y="42" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="387.5" y="66.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">10</text>
+<rect x="409.17" y="42" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="430.83" y="66.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">12</text>
+<rect x="322.5" y="42" width="130" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="20" y="137" width="54.25" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="47.12" y="161.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">2</text>
+<rect x="74.25" y="137" width="54.25" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="101.38" y="161.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">3</text>
+<rect x="128.5" y="137" width="54.25" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="155.62" y="161.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">5</text>
+<rect x="20" y="137" width="162.75" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M183.75 156 L209.75 156" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="210.75" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="251.44" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">8</text>
+<rect x="292.12" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="332.81" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">9</text>
+<rect x="210.75" y="137" width="162.75" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M374.5 156 L400.5 156" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="401.5" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="442.19" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">10</text>
+<rect x="482.88" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="523.56" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">11</text>
+<rect x="401.5" y="137" width="162.75" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M565.25 156 L591.25 156" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="592.25" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="632.94" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">12</text>
+<rect x="673.62" y="137" width="81.38" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="714.31" y="161.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">15</text>
+<rect x="592.25" y="137" width="162.75" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

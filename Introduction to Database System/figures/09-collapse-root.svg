@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="208" viewBox="0 0 985 208" role="img" aria-labelledby="title desc">
+<title id="title">Deleting Gold merges the leaves and reduces the height.</title>
+<desc id="desc">Deleting Gold merges the leaves and reduces the height.</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="492.5" y="30.78" font-size="17" fill="#285DA0" text-anchor="middle" font-weight="bold">Deleting Gold merges the leaves and reduces the height.</text>
+<path d="M405.74 91 L127.62 147" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M463.58 91 L370.88 147" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M521.42 91 L614.12 147" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M579.26 91 L857.38 147" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="376.82" y="53" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415.38" y="77.32" font-size="15.66" fill="#285DA0" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="453.94" y="53" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="492.5" y="77.1" font-size="14.99" fill="#285DA0" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="531.06" y="53" width="77.12" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="569.62" y="77.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="376.82" y="53" width="231.36" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="20" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="73.81" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Adams</text>
+<rect x="127.62" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="181.44" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Brandt</text>
+<rect x="20" y="148" width="215.25" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M236.25 167 L262.25 167" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="263.25" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="317.06" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Califieri</text>
+<rect x="370.88" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="424.69" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Crick</text>
+<rect x="263.25" y="148" width="215.25" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M479.5 167 L505.5 167" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="506.5" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="560.31" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Einstein</text>
+<rect x="614.12" y="148" width="107.62" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="667.94" y="172.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">El Said</text>
+<rect x="506.5" y="148" width="215.25" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M722.75 167 L748.75 167" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="749.75" y="148" width="215.25" height="38" rx="1" fill="#FFEDDC" stroke="#AD4823" stroke-width="1.4"/>
+<text x="857.38" y="171.76" font-size="14" fill="#AD4823" text-anchor="middle" font-weight="bold">Katz · Kim · Mozart</text>
+</g>
+</svg>

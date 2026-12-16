@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="912" viewBox="0 0 1070 912" role="img" aria-labelledby="title desc">
+<title id="title">University ER diagram linking departments, instructors, students, courses, sections, classrooms and time slots</title>
+<desc id="desc">Departments offer courses and have instructors and students. Courses have prerequisites and identify sections. Instructors advise students and teach sections. Students take sections for a grade. Each section has a classroom and a time slot.</desc>
+<defs><marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M116.5 70 L116.5 590" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M111.5 70 L111.5 590" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M190 70 L449 70" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M255.33 245.14 L358.33 153.14" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M258.67 248.86 L361.67 156.86" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M813.35 248.88 L708.35 156.88" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M816.65 245.12 L711.65 153.12" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M360 155 L449 106" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M710 155 L621 106" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M744 307 L326 307" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M245 366 L333 460" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M334.53 458.02 L469.53 562.02" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M331.47 461.98 L466.47 565.98" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M824 366 L738 460" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M738 460 L596 564" fill="none" stroke="#496479" stroke-width="2"/>
+<path d="M820 460 L910 460" fill="none" stroke="#496479" stroke-width="1.8" stroke-dasharray="6 5"/>
+<rect x="910" y="441" width="102" height="38" rx="2" fill="#FFEDDC" stroke="#AD4823" stroke-width="1.4"/>
+<text x="961" y="465.1" font-size="15" fill="#AD4823" text-anchor="middle">grade</text>
+<path d="M335 609 L195 609" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M335 606.5 L452 606.5" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M335 611.5 L452 611.5" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M618 606.5 L744 606.5" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M618 611.5 L744 611.5" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M744 609 L873 609" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M537.5 669 L537.5 721" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M532.5 669 L532.5 721" fill="none" stroke="#496479" stroke-width="1.55"/>
+<path d="M535 721 L535 770" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M46 669 L46 737 L194 737 L194 669" fill="none" stroke="#496479" stroke-width="2"/>
+<text x="61" y="789.42" font-size="13" fill="#496479" text-anchor="middle">course_id</text>
+<text x="189" y="789.42" font-size="13" fill="#496479" text-anchor="middle">prereq_id</text>
+<rect x="449" y="20" width="172" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="449" y="20" width="172" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="535" y="41.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">department</text>
+<text x="462" y="76.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">dept_name</text>
+<text x="462" y="101.6" font-size="15" fill="#172F46" text-anchor="start">building</text>
+<text x="462" y="126.6" font-size="15" fill="#172F46" text-anchor="start">budget</text>
+<rect x="174" y="247" width="152" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="174" y="247" width="152" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="250" y="268.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">instructor</text>
+<text x="187" y="303.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">ID</text>
+<text x="187" y="328.6" font-size="15" fill="#172F46" text-anchor="start">name</text>
+<text x="187" y="353.6" font-size="15" fill="#172F46" text-anchor="start">salary</text>
+<rect x="744" y="247" width="152" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="744" y="247" width="152" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="820" y="268.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">student</text>
+<text x="757" y="303.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">ID</text>
+<text x="757" y="328.6" font-size="15" fill="#172F46" text-anchor="start">name</text>
+<text x="757" y="353.6" font-size="15" fill="#172F46" text-anchor="start">tot_cred</text>
+<rect x="33" y="549" width="162" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="33" y="549" width="162" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="114" y="570.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">course</text>
+<text x="46" y="605.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">course_id</text>
+<text x="46" y="630.6" font-size="15" fill="#172F46" text-anchor="start">title</text>
+<text x="46" y="655.6" font-size="15" fill="#172F46" text-anchor="start">credits</text>
+<rect x="452" y="549" width="166" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="452" y="549" width="166" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="535" y="570.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">section</text>
+<text x="465" y="605.6" font-size="15" fill="#172F46" text-anchor="start">sec_id</text>
+<path d="M465 608.5 L511.48 608.5" fill="none" stroke="#172F46" stroke-width="1.3" stroke-dasharray="6 5"/>
+<text x="465" y="630.6" font-size="15" fill="#172F46" text-anchor="start">semester</text>
+<path d="M465 633.5 L534.98 633.5" fill="none" stroke="#172F46" stroke-width="1.3" stroke-dasharray="6 5"/>
+<text x="465" y="655.6" font-size="15" fill="#172F46" text-anchor="start">year</text>
+<path d="M465 658.5 L498.47 658.5" fill="none" stroke="#172F46" stroke-width="1.3" stroke-dasharray="6 5"/>
+<rect x="873" y="549" width="172" height="145" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="873" y="549" width="172" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="959" y="570.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">time_slot</text>
+<text x="886" y="605.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">time_slot_id</text>
+<text x="886" y="630.6" font-size="15" fill="#172F46" text-anchor="start">{ day</text>
+<text x="907" y="655.6" font-size="15" fill="#172F46" text-anchor="start">start_time</text>
+<text x="907" y="680.6" font-size="15" fill="#172F46" text-anchor="start">end_time }</text>
+<rect x="444" y="770" width="182" height="120" rx="4" fill="#FFFFFF" stroke="#285DA0" stroke-width="1.3"/>
+<rect x="444" y="770" width="182" height="33" rx="3" fill="#E2EFFD" stroke="#285DA0" stroke-width="1.3"/>
+<text x="535" y="791.94" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">classroom</text>
+<text x="457" y="826.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">building</text>
+<text x="457" y="851.6" font-size="15" fill="#172F46" text-anchor="start" text-decoration="underline">room_number</text>
+<text x="457" y="876.6" font-size="15" fill="#172F46" text-anchor="start">capacity</text>
+<path d="M18 70 L114 24 L210 70 L114 116 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="114" y="75.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">course_dept</text>
+<path d="M264 155 L360 109 L456 155 L360 201 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="360" y="160.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">inst_dept</text>
+<path d="M614 155 L710 109 L806 155 L710 201 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="710" y="160.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">stud_dept</text>
+<path d="M439 307 L535 261 L631 307 L535 353 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="535" y="312.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">advisor</text>
+<path d="M237 460 L333 414 L429 460 L333 506 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="333" y="465.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">teaches</text>
+<path d="M642 460 L738 414 L834 460 L738 506 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="738" y="465.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">takes</text>
+<path d="M239 609 L335 563 L431 609 L335 655 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<path d="M246 609 L335 568.32 L424 609 L335 649.68 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="335" y="614.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">sec_course</text>
+<path d="M648 609 L744 563 L840 609 L744 655 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="744" y="614.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">sec_time_slot</text>
+<path d="M439 721 L535 681 L631 721 L535 761 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="535" y="726.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">sec_class</text>
+<path d="M52 737 L120 697 L188 737 L120 777 Z" fill="#D8F4EE" stroke="#00776E" stroke-width="1.65"/>
+<text x="120" y="742.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">prereq</text>
+<text x="739" y="800.76" font-size="14" fill="#496479" text-anchor="start">Arrow    At most one</text>
+<text x="739" y="830.76" font-size="14" fill="#496479" text-anchor="start">Double line    Total participation</text>
+<text x="739" y="860.76" font-size="14" fill="#496479" text-anchor="start">Double diamond    Identifying relationship</text>
+</g>
+</svg>

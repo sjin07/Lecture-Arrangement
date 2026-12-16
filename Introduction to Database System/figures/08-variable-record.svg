@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="256" viewBox="0 0 876 256" role="img" aria-labelledby="title desc">
+<title id="title">Three offset and length pairs point to the ID, name and department after the salary and null bitmap</title>
+<desc id="desc">Three offset and length pairs point to the ID, name and department after the salary and null bitmap</desc>
+<defs><marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="83" width="87" height="48" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="63.5" y="112.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">21, 5</text>
+<rect x="107" y="83" width="87" height="48" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="150.5" y="112.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">26, 10</text>
+<rect x="194" y="83" width="87" height="48" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="237.5" y="112.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">36, 10</text>
+<rect x="281" y="83" width="107" height="48" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="334.5" y="112.1" font-size="15" fill="#172F46" text-anchor="middle">65000</text>
+<rect x="388" y="83" width="71" height="48" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="423.5" y="112.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">0000</text>
+<rect x="459" y="83" width="93" height="48" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="505.5" y="112.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">10101</text>
+<rect x="552" y="83" width="153" height="48" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="628.5" y="112.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Srinivasan</text>
+<rect x="705" y="83" width="145" height="48" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="777.5" y="112.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="20" y="83" width="830" height="48" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<text x="20" y="153.76" font-size="14" fill="#496479" text-anchor="middle">0</text>
+<text x="107" y="153.76" font-size="14" fill="#496479" text-anchor="middle">4</text>
+<text x="194" y="153.76" font-size="14" fill="#496479" text-anchor="middle">8</text>
+<text x="281" y="153.76" font-size="14" fill="#496479" text-anchor="middle">12</text>
+<text x="388" y="153.76" font-size="14" fill="#496479" text-anchor="middle">20</text>
+<text x="459" y="153.76" font-size="14" fill="#496479" text-anchor="middle">21</text>
+<text x="552" y="153.76" font-size="14" fill="#496479" text-anchor="middle">26</text>
+<text x="705" y="153.76" font-size="14" fill="#496479" text-anchor="middle">36</text>
+<text x="850" y="153.76" font-size="14" fill="#496479" text-anchor="middle">46</text>
+<text x="150" y="57.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Offset, length</text>
+<text x="334" y="57.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Salary</text>
+<text x="423" y="27.76" font-size="14" fill="#AD4823" text-anchor="middle" font-weight="bold">Null bitmap · 1 byte</text>
+<path d="M423 39 L423 80" fill="none" stroke="#AD4823" stroke-width="2"/>
+<text x="656" y="57.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Variable-length values</text>
+<path d="M63.5 132 L63.5 235 L496 235 L496 133" fill="none" stroke="#285DA0" stroke-width="1.7" marker-end="url(#arrow285DA0)"/>
+<path d="M150.5 132 L150.5 210 L589 210 L589 133" fill="none" stroke="#285DA0" stroke-width="1.7" marker-end="url(#arrow285DA0)"/>
+<path d="M237.5 132 L237.5 185 L742 185 L742 133" fill="none" stroke="#285DA0" stroke-width="1.7" marker-end="url(#arrow285DA0)"/>
+</g>
+</svg>

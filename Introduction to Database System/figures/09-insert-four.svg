@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="202" viewBox="0 0 804 202" role="img" aria-labelledby="title desc">
+<title id="title">The new leaf begins with 4 and needs a pointer in an already full root</title>
+<desc id="desc">The new leaf begins with 4 and needs a pointer in an already full root</desc>
+<defs><marker id="arrow00776E" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#00776E"/></marker>
+<marker id="arrow496479" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#496479"/></marker>
+<marker id="arrowAD4823" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#AD4823"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="402" y="30.1" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Insert 4 and split the first leaf. The root needs one more separator.</text>
+<path d="M350 82 L85.2 138" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M376 82 L243.6 138" fill="none" stroke="#AD4823" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#arrowAD4823)"/>
+<path d="M402 82 L402 138" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M428 82 L560.4 138" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<path d="M454 82 L718.8 138" fill="none" stroke="#496479" stroke-width="1.7" marker-end="url(#arrow496479)"/>
+<rect x="337" y="44" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="358.67" y="68.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">8</text>
+<rect x="380.33" y="44" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="402" y="68.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">10</text>
+<rect x="423.67" y="44" width="43.33" height="38" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="445.33" y="68.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">12</text>
+<rect x="337" y="44" width="130" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="20" y="139" width="65.2" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="52.6" y="163.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">2</text>
+<rect x="85.2" y="139" width="65.2" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="117.8" y="163.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">3</text>
+<rect x="20" y="139" width="130.4" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M151.4 158 L177.4 158" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="178.4" y="139" width="65.2" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="211" y="163.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">4</text>
+<rect x="243.6" y="139" width="65.2" height="38" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="276.2" y="163.44" font-size="16" fill="#AD4823" text-anchor="middle" font-weight="bold">5</text>
+<rect x="178.4" y="139" width="130.4" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M309.8 158 L335.8 158" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="336.8" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="369.4" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">8</text>
+<rect x="402" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="434.6" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">9</text>
+<rect x="336.8" y="139" width="130.4" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M468.2 158 L494.2 158" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="495.2" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="527.8" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">10</text>
+<rect x="560.4" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="593" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">11</text>
+<rect x="495.2" y="139" width="130.4" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M626.6 158 L652.6 158" fill="none" stroke="#00776E" stroke-width="1.6" marker-end="url(#arrow00776E)"/>
+<rect x="653.6" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="686.2" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">12</text>
+<rect x="718.8" y="139" width="65.2" height="38" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="751.4" y="163.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">15</text>
+<rect x="653.6" y="139" width="130.4" height="38" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

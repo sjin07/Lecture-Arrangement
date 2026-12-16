@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="164" viewBox="0 0 282 164" role="img" aria-labelledby="title desc">
+<title id="title">Parent and child pairs in PC</title>
+<desc id="desc">Parent and child pairs in PC</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="18" width="121" height="32" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="80.5" y="39.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">parent</text>
+<rect x="141" y="18" width="121" height="32" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="201.5" y="39.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">child</text>
+<rect x="20" y="50" width="121" height="32" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="80.5" y="71.1" font-size="15" fill="#172F46" text-anchor="middle">Mary</text>
+<rect x="141" y="50" width="121" height="32" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="201.5" y="71.1" font-size="15" fill="#172F46" text-anchor="middle">Tom</text>
+<rect x="20" y="82" width="121" height="32" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="80.5" y="103.1" font-size="15" fill="#172F46" text-anchor="middle">Peter</text>
+<rect x="141" y="82" width="121" height="32" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="201.5" y="103.1" font-size="15" fill="#172F46" text-anchor="middle">Mary</text>
+<rect x="20" y="114" width="121" height="32" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="80.5" y="135.1" font-size="15" fill="#172F46" text-anchor="middle">John</text>
+<rect x="141" y="114" width="121" height="32" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="201.5" y="135.1" font-size="15" fill="#172F46" text-anchor="middle">Tom</text>
+<rect x="20" y="18" width="242" height="128" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

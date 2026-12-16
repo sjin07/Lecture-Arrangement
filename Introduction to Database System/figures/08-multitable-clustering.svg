@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="576" viewBox="0 0 784 576" role="img" aria-labelledby="title desc">
+<title id="title">Each department record is followed by its instructors in the clustered file</title>
+<desc id="desc">Each department record is followed by its instructors in the clustered file</desc>
+<defs><marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="392" y="28.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Department</text>
+<rect x="175" y="43" width="150" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="250" y="63.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">dept_name</text>
+<rect x="325" y="43" width="149" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="399.5" y="63.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">building</text>
+<rect x="474" y="43" width="135" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="541.5" y="63.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">budget</text>
+<rect x="175" y="73" width="150" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="250" y="93.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="325" y="73" width="149" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="399.5" y="93.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Taylor</text>
+<rect x="474" y="73" width="135" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="541.5" y="93.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">100000</text>
+<rect x="175" y="103" width="150" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="250" y="123.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Physics</text>
+<rect x="325" y="103" width="149" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="399.5" y="123.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Watson</text>
+<rect x="474" y="103" width="135" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="541.5" y="123.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">70000</text>
+<rect x="175" y="43" width="434" height="90" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<text x="392" y="167.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">Instructor</text>
+<rect x="161" y="182" width="92" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="207" y="202.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ID</text>
+<rect x="253" y="182" width="137" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321.5" y="202.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="390" y="182" width="138" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="459" y="202.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">dept_name</text>
+<rect x="528" y="182" width="95" height="30" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="575.5" y="202.1" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="161" y="212" width="92" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="207" y="232.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">10101</text>
+<rect x="253" y="212" width="137" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321.5" y="232.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Srinivasan</text>
+<rect x="390" y="212" width="138" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="459" y="232.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="528" y="212" width="95" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="575.5" y="232.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">65000</text>
+<rect x="161" y="242" width="92" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="207" y="262.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">33456</text>
+<rect x="253" y="242" width="137" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321.5" y="262.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="390" y="242" width="138" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="459" y="262.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">Physics</text>
+<rect x="528" y="242" width="95" height="30" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="575.5" y="262.1" font-size="15" fill="#00776E" text-anchor="middle" font-weight="bold">87000</text>
+<rect x="161" y="272" width="92" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="207" y="292.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">45565</text>
+<rect x="253" y="272" width="137" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321.5" y="292.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Katz</text>
+<rect x="390" y="272" width="138" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="459" y="292.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="528" y="272" width="95" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="575.5" y="292.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">75000</text>
+<rect x="161" y="302" width="92" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="207" y="322.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">83821</text>
+<rect x="253" y="302" width="137" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="321.5" y="322.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Brandt</text>
+<rect x="390" y="302" width="138" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="459" y="322.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="528" y="302" width="95" height="30" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="575.5" y="322.1" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">92000</text>
+<rect x="161" y="182" width="462" height="150" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M392 338 L392 368" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="392" y="392.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Clustered file</text>
+<rect x="110" y="408" width="150" height="25" rx="0" fill="#285DA0" stroke="#D0DEE8" stroke-width="1"/>
+<text x="185" y="425.26" font-size="14" fill="#FFFFFF" text-anchor="middle">Comp. Sci.</text>
+<rect x="260" y="408" width="149" height="25" rx="0" fill="#285DA0" stroke="#D0DEE8" stroke-width="1"/>
+<text x="334.5" y="425.26" font-size="14" fill="#FFFFFF" text-anchor="middle">Taylor</text>
+<rect x="409" y="408" width="135" height="25" rx="0" fill="#285DA0" stroke="#D0DEE8" stroke-width="1"/>
+<text x="476.5" y="425.26" font-size="14" fill="#FFFFFF" text-anchor="middle">100000</text>
+<rect x="110" y="408" width="434" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="185" y="433" width="92" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="231" y="450.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">10101</text>
+<rect x="277" y="433" width="137" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="345.5" y="450.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Srinivasan</text>
+<rect x="414" y="433" width="138" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="483" y="450.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="552" y="433" width="95" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="599.5" y="450.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">65000</text>
+<rect x="185" y="433" width="462" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="185" y="458" width="92" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="231" y="475.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">45565</text>
+<rect x="277" y="458" width="137" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="345.5" y="475.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Katz</text>
+<rect x="414" y="458" width="138" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="483" y="475.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="552" y="458" width="95" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="599.5" y="475.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">75000</text>
+<rect x="185" y="458" width="462" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="185" y="483" width="92" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="231" y="500.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">83821</text>
+<rect x="277" y="483" width="137" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="345.5" y="500.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Brandt</text>
+<rect x="414" y="483" width="138" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="483" y="500.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">Comp. Sci.</text>
+<rect x="552" y="483" width="95" height="25" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="599.5" y="500.26" font-size="14" fill="#285DA0" text-anchor="middle" font-weight="bold">92000</text>
+<rect x="185" y="483" width="462" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="110" y="508" width="150" height="25" rx="0" fill="#00776E" stroke="#D0DEE8" stroke-width="1"/>
+<text x="185" y="525.26" font-size="14" fill="#FFFFFF" text-anchor="middle">Physics</text>
+<rect x="260" y="508" width="149" height="25" rx="0" fill="#00776E" stroke="#D0DEE8" stroke-width="1"/>
+<text x="334.5" y="525.26" font-size="14" fill="#FFFFFF" text-anchor="middle">Watson</text>
+<rect x="409" y="508" width="135" height="25" rx="0" fill="#00776E" stroke="#D0DEE8" stroke-width="1"/>
+<text x="476.5" y="525.26" font-size="14" fill="#FFFFFF" text-anchor="middle">70000</text>
+<rect x="110" y="508" width="434" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="185" y="533" width="92" height="25" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="231" y="550.26" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">33456</text>
+<rect x="277" y="533" width="137" height="25" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="345.5" y="550.26" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Gold</text>
+<rect x="414" y="533" width="138" height="25" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="483" y="550.26" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">Physics</text>
+<rect x="552" y="533" width="95" height="25" rx="0" fill="#D8F4EE" stroke="#D0DEE8" stroke-width="1"/>
+<text x="599.5" y="550.26" font-size="14" fill="#00776E" text-anchor="middle" font-weight="bold">87000</text>
+<rect x="185" y="533" width="462" height="25" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

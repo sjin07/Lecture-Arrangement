@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="554" viewBox="0 0 802 554" role="img" aria-labelledby="title desc">
+<title id="title">A join on Kim yields two extra rows, shaded orange, after the employee table is split</title>
+<desc id="desc">A join on Kim yields two extra rows, shaded orange, after the employee table is split</desc>
+<defs><marker id="arrow285DA0" markerWidth="9" markerHeight="9" refX="8.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 L2 4.5 Z" fill="#285DA0"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="401" y="29.44" font-size="16" fill="#285DA0" text-anchor="middle" font-weight="bold">employee</text>
+<rect x="121" y="46" width="100" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="66.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ID</text>
+<rect x="221" y="46" width="92" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="66.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="313" y="46" width="103" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="66.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">street</text>
+<rect x="416" y="46" width="154" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="66.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">city</text>
+<rect x="570" y="46" width="111" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="66.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="121" y="77" width="100" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="97.6" font-size="15" fill="#172F46" text-anchor="middle">57766</text>
+<rect x="221" y="77" width="92" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="97.6" font-size="15" fill="#172F46" text-anchor="middle">Kim</text>
+<rect x="313" y="77" width="103" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="97.6" font-size="15" fill="#172F46" text-anchor="middle">Main</text>
+<rect x="416" y="77" width="154" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="97.6" font-size="15" fill="#172F46" text-anchor="middle">Perryridge</text>
+<rect x="570" y="77" width="111" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="97.6" font-size="15" fill="#172F46" text-anchor="middle">75000</text>
+<rect x="121" y="108" width="100" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="128.6" font-size="15" fill="#172F46" text-anchor="middle">98776</text>
+<rect x="221" y="108" width="92" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="128.6" font-size="15" fill="#172F46" text-anchor="middle">Kim</text>
+<rect x="313" y="108" width="103" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="128.6" font-size="15" fill="#172F46" text-anchor="middle">North</text>
+<rect x="416" y="108" width="154" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="128.6" font-size="15" fill="#172F46" text-anchor="middle">Hampton</text>
+<rect x="570" y="108" width="111" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="128.6" font-size="15" fill="#172F46" text-anchor="middle">67000</text>
+<rect x="121" y="46" width="560" height="93" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M226 142 L142 200" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M576 142 L581 200" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<rect x="34" y="204" width="100" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="84" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ID</text>
+<rect x="134" y="204" width="92" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="180" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="34" y="235" width="100" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="84" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">57766</text>
+<rect x="134" y="235" width="92" height="31" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="180" y="255.6" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="34" y="266" width="100" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="84" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">98776</text>
+<rect x="134" y="266" width="92" height="31" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="180" y="286.6" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="34" y="204" width="192" height="93" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="296" y="204" width="92" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="342" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="388" y="204" width="103" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="439.5" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">street</text>
+<rect x="491" y="204" width="154" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="568" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">city</text>
+<rect x="645" y="204" width="111" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="700.5" y="224.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="296" y="235" width="92" height="31" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="342" y="255.6" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="388" y="235" width="103" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="439.5" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">Main</text>
+<rect x="491" y="235" width="154" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="568" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">Perryridge</text>
+<rect x="645" y="235" width="111" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="700.5" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">75000</text>
+<rect x="296" y="266" width="92" height="31" rx="0" fill="#E2EFFD" stroke="#D0DEE8" stroke-width="1"/>
+<text x="342" y="286.6" font-size="15" fill="#285DA0" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="388" y="266" width="103" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="439.5" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">North</text>
+<rect x="491" y="266" width="154" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="568" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">Hampton</text>
+<rect x="645" y="266" width="111" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="700.5" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">67000</text>
+<rect x="296" y="204" width="460" height="93" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<path d="M132 302 L290 343" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<path d="M574 302 L516 343" fill="none" stroke="#285DA0" stroke-width="2" marker-end="url(#arrow285DA0)"/>
+<text x="401" y="345.44" font-size="16" fill="#00776E" text-anchor="middle" font-weight="bold">Join on name</text>
+<rect x="121" y="370" width="100" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="390.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ID</text>
+<rect x="221" y="370" width="92" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="390.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="313" y="370" width="103" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="390.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">street</text>
+<rect x="416" y="370" width="154" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="390.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">city</text>
+<rect x="570" y="370" width="111" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="390.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="121" y="401" width="100" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="421.6" font-size="15" fill="#172F46" text-anchor="middle">57766</text>
+<rect x="221" y="401" width="92" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="421.6" font-size="15" fill="#172F46" text-anchor="middle">Kim</text>
+<rect x="313" y="401" width="103" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="421.6" font-size="15" fill="#172F46" text-anchor="middle">Main</text>
+<rect x="416" y="401" width="154" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="421.6" font-size="15" fill="#172F46" text-anchor="middle">Perryridge</text>
+<rect x="570" y="401" width="111" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="421.6" font-size="15" fill="#172F46" text-anchor="middle">75000</text>
+<rect x="121" y="432" width="100" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="452.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">57766</text>
+<rect x="221" y="432" width="92" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="452.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="313" y="432" width="103" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="452.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">North</text>
+<rect x="416" y="432" width="154" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="452.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Hampton</text>
+<rect x="570" y="432" width="111" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="452.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">67000</text>
+<rect x="121" y="463" width="100" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="483.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">98776</text>
+<rect x="221" y="463" width="92" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="483.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Kim</text>
+<rect x="313" y="463" width="103" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="483.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Main</text>
+<rect x="416" y="463" width="154" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="483.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">Perryridge</text>
+<rect x="570" y="463" width="111" height="31" rx="0" fill="#FFEDDC" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="483.6" font-size="15" fill="#AD4823" text-anchor="middle" font-weight="bold">75000</text>
+<rect x="121" y="494" width="100" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="171" y="514.6" font-size="15" fill="#172F46" text-anchor="middle">98776</text>
+<rect x="221" y="494" width="92" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="267" y="514.6" font-size="15" fill="#172F46" text-anchor="middle">Kim</text>
+<rect x="313" y="494" width="103" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="364.5" y="514.6" font-size="15" fill="#172F46" text-anchor="middle">North</text>
+<rect x="416" y="494" width="154" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="493" y="514.6" font-size="15" fill="#172F46" text-anchor="middle">Hampton</text>
+<rect x="570" y="494" width="111" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="625.5" y="514.6" font-size="15" fill="#172F46" text-anchor="middle">67000</text>
+<rect x="121" y="370" width="560" height="155" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>

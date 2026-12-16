@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="438" viewBox="0 0 665 438" role="img" aria-labelledby="title desc">
+<title id="title">ID, name, department and salary are stored separately in matching row order</title>
+<desc id="desc">ID, name, department and salary are stored separately in matching row order</desc>
+<defs></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="18" width="106" height="31" rx="0" fill="#285DA0" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="38.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ID</text>
+<rect x="18" y="49" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="69.6" font-size="15" fill="#172F46" text-anchor="middle">10101</text>
+<rect x="18" y="80" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="100.6" font-size="15" fill="#172F46" text-anchor="middle">12121</text>
+<rect x="18" y="111" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="131.6" font-size="15" fill="#172F46" text-anchor="middle">15151</text>
+<rect x="18" y="142" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="162.6" font-size="15" fill="#172F46" text-anchor="middle">22222</text>
+<rect x="18" y="173" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="193.6" font-size="15" fill="#172F46" text-anchor="middle">32343</text>
+<rect x="18" y="204" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="224.6" font-size="15" fill="#172F46" text-anchor="middle">33456</text>
+<rect x="18" y="235" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">45565</text>
+<rect x="18" y="266" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">58583</text>
+<rect x="18" y="297" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="317.6" font-size="15" fill="#172F46" text-anchor="middle">76543</text>
+<rect x="18" y="328" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="348.6" font-size="15" fill="#172F46" text-anchor="middle">76766</text>
+<rect x="18" y="359" width="106" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="379.6" font-size="15" fill="#172F46" text-anchor="middle">83821</text>
+<rect x="18" y="390" width="106" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="71" y="410.6" font-size="15" fill="#172F46" text-anchor="middle">98345</text>
+<rect x="18" y="18" width="106" height="403" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="151" y="18" width="158" height="31" rx="0" fill="#00776E" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="38.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">name</text>
+<rect x="151" y="49" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="69.6" font-size="15" fill="#172F46" text-anchor="middle">Srinivasan</text>
+<rect x="151" y="80" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="100.6" font-size="15" fill="#172F46" text-anchor="middle">Wu</text>
+<rect x="151" y="111" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="131.6" font-size="15" fill="#172F46" text-anchor="middle">Mozart</text>
+<rect x="151" y="142" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="162.6" font-size="15" fill="#172F46" text-anchor="middle">Einstein</text>
+<rect x="151" y="173" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="193.6" font-size="15" fill="#172F46" text-anchor="middle">El Said</text>
+<rect x="151" y="204" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="224.6" font-size="15" fill="#172F46" text-anchor="middle">Gold</text>
+<rect x="151" y="235" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">Katz</text>
+<rect x="151" y="266" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">Califieri</text>
+<rect x="151" y="297" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="317.6" font-size="15" fill="#172F46" text-anchor="middle">Singh</text>
+<rect x="151" y="328" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="348.6" font-size="15" fill="#172F46" text-anchor="middle">Crick</text>
+<rect x="151" y="359" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="379.6" font-size="15" fill="#172F46" text-anchor="middle">Brandt</text>
+<rect x="151" y="390" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="230" y="410.6" font-size="15" fill="#172F46" text-anchor="middle">Kim</text>
+<rect x="151" y="18" width="158" height="403" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="336" y="18" width="158" height="31" rx="0" fill="#6645A5" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="38.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">dept_name</text>
+<rect x="336" y="49" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="69.6" font-size="15" fill="#172F46" text-anchor="middle">Comp. Sci.</text>
+<rect x="336" y="80" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="100.6" font-size="15" fill="#172F46" text-anchor="middle">Finance</text>
+<rect x="336" y="111" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="131.6" font-size="15" fill="#172F46" text-anchor="middle">Music</text>
+<rect x="336" y="142" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="162.6" font-size="15" fill="#172F46" text-anchor="middle">Physics</text>
+<rect x="336" y="173" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="193.6" font-size="15" fill="#172F46" text-anchor="middle">History</text>
+<rect x="336" y="204" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="224.6" font-size="15" fill="#172F46" text-anchor="middle">Physics</text>
+<rect x="336" y="235" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">Comp. Sci.</text>
+<rect x="336" y="266" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">History</text>
+<rect x="336" y="297" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="317.6" font-size="15" fill="#172F46" text-anchor="middle">Finance</text>
+<rect x="336" y="328" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="348.6" font-size="15" fill="#172F46" text-anchor="middle">Biology</text>
+<rect x="336" y="359" width="158" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="379.6" font-size="15" fill="#172F46" text-anchor="middle">Comp. Sci.</text>
+<rect x="336" y="390" width="158" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="415" y="410.6" font-size="15" fill="#172F46" text-anchor="middle">Elec. Eng.</text>
+<rect x="336" y="18" width="158" height="403" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+<rect x="521" y="18" width="126" height="31" rx="0" fill="#172F46" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="38.6" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="521" y="49" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="69.6" font-size="15" fill="#172F46" text-anchor="middle">65000</text>
+<rect x="521" y="80" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="100.6" font-size="15" fill="#172F46" text-anchor="middle">90000</text>
+<rect x="521" y="111" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="131.6" font-size="15" fill="#172F46" text-anchor="middle">40000</text>
+<rect x="521" y="142" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="162.6" font-size="15" fill="#172F46" text-anchor="middle">95000</text>
+<rect x="521" y="173" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="193.6" font-size="15" fill="#172F46" text-anchor="middle">60000</text>
+<rect x="521" y="204" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="224.6" font-size="15" fill="#172F46" text-anchor="middle">87000</text>
+<rect x="521" y="235" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="255.6" font-size="15" fill="#172F46" text-anchor="middle">75000</text>
+<rect x="521" y="266" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="286.6" font-size="15" fill="#172F46" text-anchor="middle">62000</text>
+<rect x="521" y="297" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="317.6" font-size="15" fill="#172F46" text-anchor="middle">80000</text>
+<rect x="521" y="328" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="348.6" font-size="15" fill="#172F46" text-anchor="middle">72000</text>
+<rect x="521" y="359" width="126" height="31" rx="0" fill="#FFFFFF" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="379.6" font-size="15" fill="#172F46" text-anchor="middle">92000</text>
+<rect x="521" y="390" width="126" height="31" rx="0" fill="#F2F6FA" stroke="#D0DEE8" stroke-width="1"/>
+<text x="584" y="410.6" font-size="15" fill="#172F46" text-anchor="middle">80000</text>
+<rect x="521" y="18" width="126" height="403" rx="0" fill="none" stroke="#90A9BE" stroke-width="1"/>
+</g>
+</svg>
