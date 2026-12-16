@@ -159,6 +159,8 @@ Much lower variance than Monte-Carlo importance Sampling
 
 This is off-policy TD control
 
+When the MDP changes, the Q-learning update has the same form. New samples reflect the changed transitions and rewards. Continuing to explore and giving recent samples enough weight lets the estimates adapt.
+
 No importance sampling is required
 
 Here, the behavior policy $\mu$ is $\epsilon$-greedy $Q(s,a)$
@@ -193,6 +195,8 @@ For fixed epsilon, Sarsa and Q-learning tends to be like this:
 
 *Approximate curves redrawn from the lecture example. With $\epsilon=0.1$, SARSA settles near $-25$ per episode and Q-learning near $-50$.*
 
+With $\epsilon=0.1$, exploratory moves can push the agent over the cliff. Q-learning evaluates the greedy next action, so it can favor a route along the edge even while the behavior policy still explores. SARSA accounts for that exploration and can earn more during training when falls are costly. If exploration decays to zero while every state–action pair is visited sufficiently often, both can learn the optimal route.
+
 ## Relationship Between DP and TD
 
 | Types of Bellman Equation                   | Full Backup (DP)            | Sample Backup (TD) |
@@ -203,10 +207,7 @@ For fixed epsilon, Sarsa and Q-learning tends to be like this:
 
 ## Maximization Bias
 
-With using bootstrapping (of idea of TD learning), if the policy and other q value iteratively updated with wrong (biased) q-value, the bias can be a lot
-
-If Maximization Bias happens on all state, it wouldn't be a problem
-- If maximization bias happens selectively, the model can choose suboptimal policy initially
+Q-learning selects the largest of several noisy estimates. An action with a positive estimation error is more likely to win the comparison, so its estimate can make the TD target too high. Adding the same offset to every action in one state leaves their ordering unchanged. Uneven errors can make a suboptimal action look best.
 
 ### Double Q-Learning
 
@@ -234,4 +235,4 @@ $$
 
 In either case, set $S\leftarrow S'$.
 
-We can use multiple Q values also! -> it stabilizes learning as well
+More than two estimates can also stabilize learning. Some methods use the smaller of two estimates for the same state–action pair to limit overestimation. Double Q-learning separates action selection from evaluation by alternating the roles of the two estimators.

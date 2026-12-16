@@ -129,6 +129,14 @@ End to end learning of values $Q(s,a)$ from pixels $s$
 
 Input state is stack of raw pixels from last 4 frames
 
+A single frame shows position. Comparing successive frames also reveals the direction and speed of motion. With $84\times84$ grayscale pixels per frame and 256 possible values per pixel, four stacked frames have up to
+
+$$
+256^{84\times84\times4}
+$$
+
+possible pixel patterns. Even before accounting for actions, this makes a lookup table impractical.
+
 Output is $Q(s,a)$ for 18 joystick / button positions
 
 Reward is change in score for that step
